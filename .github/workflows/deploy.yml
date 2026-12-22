@@ -38,6 +38,9 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Preparar ficheros públicos del hub
+        run: bash scripts/deploy/preparar-hub.sh
+
       # ── Hub (calculadoras-financieras.es) ────────────────────────────────
       - name: Deploy Hub
         if: ${{ github.event.inputs.target == 'all' || github.event.inputs.target == 'hub' || github.event_name == 'push' }}
@@ -45,7 +48,7 @@ jobs:
         with:
           apiToken: ${{ secrets.CF_API_TOKEN }}
           accountId: ${{ secrets.CF_ACCOUNT_ID }}
-          command: pages deploy . --project-name=calculadoras-financieras --branch=main --commit-dirty=true
+          command: pages deploy _site --project-name=calculadoras-financieras --branch=main --commit-dirty=true
 
       # ── Simular Hipoteca (simular-hipoteca.es) ───────────────────────────
       - name: Deploy Simular Hipoteca

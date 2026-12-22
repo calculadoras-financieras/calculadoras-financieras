@@ -1,97 +1,77 @@
 # CLAUDE.md — Instrucciones permanentes del proyecto
 
-> Este archivo es leído automáticamente por Claude Code al inicio de cada sesión.
+> Claude Code lee este archivo al inicio de cada sesión. Última revisión: 2026-12-22.
 
----
+## Entorno
 
-## ⚡ INICIO DE SESIÓN — LO PRIMERO QUE HACE CLAUDE
+- PC local con **Windows 11** (desde diciembre de 2026). Terminal: PowerShell; también hay Git Bash.
+- Carpeta del repo: `C:\Users\Usuario\Desktop\calculadoras-financieras`
+- Herramientas: git, Node, Python, `gh`, `wrangler`.
+- David habla en español: responder en español.
 
-Al arrancar cualquier sesión nueva, Claude debe ejecutar esto antes de cualquier otra cosa:
+## Inicio de sesión
 
 ```bash
-# 1. Verificar si el PAT está disponible
-if [ ! -f /root/.git-pat ]; then
-  echo "⚠️  FALTA EL PAT. David debe ejecutar:"
-  echo 'echo -n "ghp_TOKEN_AQUI" > /root/.git-pat && chmod 600 /root/.git-pat'
-fi
-
-# 2. Posicionarse en el repo y sincronizar
-cd /home/user/calculadoras-financieras
-PAT=$(cat /root/.git-pat 2>/dev/null)
-git fetch "https://${PAT}@github.com/calculadoras-financieras/calculadoras-financieras.git" 2>/dev/null
-git checkout dev
-git reset --hard origin/dev
+git status -sb
+git fetch origin
+git switch dev && git pull --ff-only
 ```
 
-Si `/root/.git-pat` no existe, pedirle el PAT a David antes de continuar.
+No usar `git reset --hard` sin revisar antes si hay cambios locales.
 
----
+## Git y despliegue
 
-## PUSH A GITHUB — REGLA CRÍTICA
+- `git push origin <rama>` funciona desde este PC (la credencial va en la URL del remoto, en `.git/config`).
+- Flujo: rama `claude/…` → `dev` (verificar) → `main`.
+- **Nunca mergear ni pushear a `main` sin confirmación explícita de David.** Un encargo de «publicar» cuenta como confirmación para ese encargo, después de verificar `dev`.
+- Push a `dev` ejecuta `deploy-dev.yml`; push a `main`, `deploy.yml`. Tardan unos minutos.
+- El hub se despliega desde `_site/`, que genera `scripts/deploy/preparar-hub.sh`. Un fichero público nuevo en la raíz hay que añadirlo a ese script.
+- No ejecutar `wrangler pages deploy .` desde la raíz: subiría secretos locales.
 
-**NUNCA usar `git push origin` — da 403. SIEMPRE usar URL completa con PAT.**
+## El repositorio es PÚBLICO
 
-El proxy local de Claude Code (CCR) solo tiene permisos de lectura.
-El PAT de GitHub es la única forma de escribir.
+Nunca versionar secretos. En la raíz hay, sin versionar, códigos de recuperación y una clave de Google: no abrirlos, copiarlos ni añadirlos a git. Antes de `git add`, revisar `git status`; evitar `git add -A` a ciegas.
 
-**El PAT NO persiste entre sesiones CCR.** Se guarda en `/root/.git-pat` al inicio de cada sesión.
+## Estructura
 
-### Push a dev (el más habitual):
+- HTML/CSS/JS estático, tema oscuro `#1b2838`, sin build.
+- Hub en la raíz + 8 calculadoras con blog en `apps/`. `apps/calculadora-financiera` es una página antigua que no se despliega.
+- Hosting: Cloudflare Pages (plan gratuito).
+
+| Web | Carpeta | Producción | Dev (`*.pages.dev`) |
+|---|---|---|---|
+| Hub | raíz | calculadoras-financieras.es | calculadoras-financieras-dev |
+| Hipoteca | apps/simular-hipoteca | simular-hipoteca.es | simular-hipoteca-dev |
+| IRPF | apps/calculadora-irpf | calculadora-irpf.es | calculadora-irpf-dev |
+| Finiquito | apps/calculadora-finiquito | calculadora-finiquito.es | calculadora-finiquito-dev |
+| Pensión | apps/calculadora-pension | calculadora-pension.es | calculadora-pension-dev |
+| Inversión | apps/calculadora-inversion | calculadora-inversion.es | calculadora-inversion-dev |
+| Ahorro | apps/calculadora-ahorro | calculadora-ahorro.es | calculadora-ahorro-dev |
+| Préstamo | apps/calculadora-prestamo | calculadora-prestamo.es | calculadora-prestamo-dev |
+| Salario | apps/calculadora-salario | calculadora-salario**.com** | calculadora-salario-dev |
+
+## Publicar artículos del blog
+
+1. Revisar los slugs que ya existen en `apps/<site>/blog/` para no repetir temas.
+2. Verificar en fuentes actuales toda cifra que dependa del año (SMI, pensiones, Euríbor, BCE, IRPF…). No inventar ofertas de bancos ni datos. Si algo no está confirmado en el BOE, decirlo en el texto.
+3. Escribir un fichero por web en `scripts/blog/lotes/AAAA-MM/<site>.md` (formato descrito en `scripts/blog/generar.py`).
+4. Generar y validar desde la raíz:
+
 ```bash
-PAT=$(cat /root/.git-pat)
-git push "https://${PAT}@github.com/calculadoras-financieras/calculadoras-financieras.git" HEAD:dev
-git fetch "https://${PAT}@github.com/calculadoras-financieras/calculadoras-financieras.git" dev:refs/remotes/origin/dev
+python scripts/blog/generar.py scripts/blog/lotes/AAAA-MM AAAA-MM-DD
+python scripts/blog/validar.py
 ```
 
-### Push a main (solo cuando David confirme):
-```bash
-PAT=$(cat /root/.git-pat)
-git push "https://${PAT}@github.com/calculadoras-financieras/calculadoras-financieras.git" HEAD:main
-git fetch "https://${PAT}@github.com/calculadoras-financieras/calculadoras-financieras.git" main:refs/remotes/origin/main
-```
+El generador crea el HTML y actualiza `sitemap.xml` y `blog/index.html`. No sobrescribe artículos: para regenerar uno, borrar su HTML. La plantilla está en `scripts/blog/plantilla.py`.
 
-### Push de rama claude/:
-```bash
-PAT=$(cat /root/.git-pat)
-RAMA="claude/nombre-rama"
-git push "https://${PAT}@github.com/calculadoras-financieras/calculadoras-financieras.git" HEAD:${RAMA}
-git fetch "https://${PAT}@github.com/calculadoras-financieras/calculadoras-financieras.git" ${RAMA}:refs/remotes/origin/${RAMA}
-```
+Normas de contenido: título claro, `meta description` de 160 caracteres como máximo, introducción, 3–4 apartados con tabla o ejemplo calculado, 3 artículos relacionados, llamada a la calculadora y aviso orientativo.
 
-El `git fetch` después de cada push actualiza el tracking local y evita que
-el stop-hook bloquee el cierre de sesión.
+Estado a 2026-12-22: 50 artículos por web (400 en total).
 
----
+## Pendiente
 
-## VERIFICAR DEPLOY EN CLOUDFLARE PAGES
+Las tareas con fecha están en `tasks.json`. Además:
 
-El push a `dev` dispara `deploy-dev.yml` automáticamente (~2-3 min).
-
-- **Workflows:** `github.com/calculadoras-financieras/calculadoras-financieras/actions`
-- **Hub:** https://calculadoras-financieras-dev.pages.dev
-- **Hipoteca:** https://simular-hipoteca-dev.pages.dev
-- **IRPF:** https://calculadora-irpf-dev.pages.dev
-- **Finiquito:** https://calculadora-finiquito-dev.pages.dev
-- **Pensión:** https://calculadora-pension-dev.pages.dev
-- **Inversión:** https://calculadora-inversion-dev.pages.dev
-- **Ahorro:** https://calculadora-ahorro-dev.pages.dev
-- **Préstamo:** https://calculadora-prestamo-dev.pages.dev
-- **Salario:** https://calculadora-salario-dev.pages.dev
-
-Producción (solo tras confirmar dev): dominios propios vía `deploy.yml`.
-
----
-
-## ESTRUCTURA DEL PROYECTO
-
-- **Stack:** HTML/CSS/JS estático puro, tema oscuro `#1b2838`, sin build step
-- **9 microsites** en `apps/` + hub en raíz del repo
-- **Ramas:** `dev` (preview/testing) → `main` (producción, solo con OK de David)
-- **Ramas de trabajo:** siempre con prefijo `claude/`
-- **Hosting:** Cloudflare Pages (free tier), sin Netlify
-- **Repo GitHub:** `calculadoras-financieras/calculadoras-financieras`
-
-## REGLA DE MERGE
-
-Nunca mergear ni pushear a `main` sin confirmación explícita de David.
-Flujo siempre: rama `claude/` → `dev` (verificar) → `main`.
+- Las calculadoras todavía no se han revisado con las cifras de 2027.
+- Los bloques de anuncios AdSense siguen comentados con `data-ad-slot="XXXXXXXXXX"`.
+- GitHub desactiva los workflows programados tras un periodo sin actividad en el repo (monitor, informe diario, recordatorios). Se reactivan en la pestaña Actions o con `gh workflow enable`.

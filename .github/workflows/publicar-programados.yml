@@ -1,0 +1,45 @@
+name: 📝 Publicar artículos programados
+
+# Solo se ejecuta cuando este fichero está en main.
+on:
+  schedule:
+    - cron: '30 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: publicar-programados
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Publicar la tanda que toque
+        run: |
+          python scripts/blog/publicar.py
+          python scripts/blog/validar.py
+
+      - name: Commit, push y despliegue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps scripts/blog
+          git commit -m "feat(blog): tanda programada de artículos"
+          git push origin main
+          # Los push hechos con GITHUB_TOKEN no disparan workflows: se lanza el despliegue a mano
+          gh workflow run deploy.yml --ref main
+          git push origin main:dev || echo "dev ha divergido de main; fusionar a mano"

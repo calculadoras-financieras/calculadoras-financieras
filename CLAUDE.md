@@ -68,6 +68,15 @@ Normas de contenido: título claro, `meta description` de 160 caracteres como m�
 
 Estado a 2026-12-22: 50 artículos por web (400 en total).
 
+## Artículos programados
+
+Cola en `scripts/blog/programados/AAAA-MM-DD/<site>.md`: 8 tandas (7/01 a 22/04/2027), 10 artículos por web. `.github/workflows/publicar-programados.yml` publica cada día la tanda vencida (mínimo 14 días entre tandas), hace push a `main`, despliega y sincroniza `dev`. **Solo funciona con el workflow en `main`.**
+
+- Revisar la cola: `python scripts/blog/revisar_cola.py`
+- Retrasar una tanda: renombrar su carpeta. Quitar un artículo: borrar su bloque y las referencias `r:` que lo citen.
+- Cifras permitidas: `scripts/blog/DATOS.md`. Ejemplos: `node scripts/blog/calc.js "..."`. Fuentes: `scripts/blog/fuentes.py`.
+- Antes de rellenar la cola otra vez, a mediados de abril de 2027.
+
 ## Pendiente
 
 Las tareas con fecha están en `tasks.json`. Además:

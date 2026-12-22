@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Plantilla HTML de los artículos del blog (8 microsites)."""
 import json
+import re
 
 SITES = {
     "simular-hipoteca": {
@@ -113,6 +114,25 @@ def article_html(site_key, article, today, updated):
                 body_sections.append(f"<ul>{items}</ul>")
     body_html = "\n".join(body_sections)
 
+    # Índice (solo artículos con varios apartados y formato nuevo)
+    faq = article.get("faq") or []
+    fuentes = article.get("fuentes") or []
+    if fuentes and len(article["sections"]) >= 3:
+        for n, sec in enumerate(article["sections"], 1):
+            body_html = body_html.replace(f"<h2>{sec['h2']}</h2>", f'<h2 id="s{n}">{sec["h2"]}</h2>', 1)
+        indice = "".join(f'<li><a href="#s{n}">{sec["h2"]}</a></li>' for n, sec in enumerate(article["sections"], 1))
+        body_html = f'<div class="dato"><strong>En este artículo</strong><ul>{indice}</ul><a href="/">→ {article["cta_btn"]}</a></div>\n' + body_html
+
+    schema_faq = ""
+    if faq:
+        body_html += "\n<h2>Preguntas frecuentes</h2>\n" + "\n".join(f"<h3>{q}</h3>\n<p>{a}</p>" for q, a in faq)
+        datos = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in faq]}
+        schema_faq = f'<script type="application/ld+json">{json.dumps(datos, ensure_ascii=False)}</script>\n'
+    if fuentes:
+        enlaces = "".join(f'<li><a href="{u}" rel="noopener" target="_blank">{n}</a></li>' for n, u in fuentes)
+        body_html += f"\n<h2>Fuentes oficiales</h2>\n<ul>{enlaces}</ul>"
+
     # Related articles
     related_items = "".join(
         f'<li><a href="{r["slug"]}.html">{r["label"]}</a></li>'
@@ -177,7 +197,7 @@ footer a{{color:#10B981;text-decoration:none}}
 <script type="application/ld+json">{json.dumps(schema_article, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(schema_breadcrumb, ensure_ascii=False)}</script>
 <link rel="icon" type="image/svg+xml" href="{FAVICON}">
-</head>
+{schema_faq}</head>
 <style>
 html{{background:#1b2838}}
 body{{background:#1b2838!important;color:#c8d8e8!important}}

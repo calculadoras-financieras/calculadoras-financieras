@@ -7,6 +7,6 @@ cd "$(dirname "$0")/../.."
 rm -rf _site
 mkdir _site
 cp index.html aviso-legal.html privacidad.html cookies.html terminos.html \
-   _headers ads.txt robots.txt sitemap.xml sitemap_index.xml favicon.svg og-image.jpg _site/
+   sobre-nosotros.html _headers ads.txt robots.txt sitemap.xml sitemap_index.xml favicon.svg og-image.jpg _site/
 cp -r assets legal _site/
 echo "Hub preparado: $(find _site -type f | wc -l) ficheros"

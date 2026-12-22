@@ -17,12 +17,16 @@ Un fichero <site>.md por microsite. Formato de cada artículo:
     | cabecera | cabecera |
     | celda | celda |
     > Etiqueta: texto destacado
+    ? Pregunta frecuente
+    = Respuesta de la pregunta anterior (un párrafo)
+    f: clave-fuente-1, clave-fuente-2   (claves de fuentes.py)
 Es idempotente: no sobrescribe artículos ni duplica entradas.
 """
 import html, json, re, sys
 from pathlib import Path
 
 from plantilla import SITES, article_html
+from fuentes import FUENTES
 
 MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 CTA = {
@@ -47,7 +51,7 @@ def parse(text):
     for chunk in re.split(r"^=== ", text, flags=re.M)[1:]:
         lines = chunk.strip().split("\n")
         slug, title = (x.strip() for x in lines[0].split("|", 1))
-        art = {"slug": slug, "title": title, "h1": title, "sections": [], "intro": ""}
+        art = {"slug": slug, "title": title, "h1": title, "sections": [], "intro": "", "faq": [], "fuentes": []}
         blocks = None
         for line in lines[1:]:
             line = line.strip()
@@ -59,6 +63,12 @@ def parse(text):
                 art["breadcrumb"] = line[3:]
             elif line[:3] == "r: ":
                 art["related"] = [s.strip() for s in line[3:].split(",")]
+            elif line[:3] == "f: ":
+                art["fuentes"] = [FUENTES[k.strip()] for k in line[3:].split(",")]
+            elif line.startswith("? "):
+                art["faq"].append([line[2:], ""])
+            elif line.startswith("= "):
+                art["faq"][-1][1] = inline(line[2:])
             elif line.startswith("## "):
                 blocks = []
                 art["sections"].append({"h2": line[3:], "blocks": blocks})
@@ -87,6 +97,8 @@ def main(lote, fecha):
     y, m, _ = fecha.split("-")
     mes = f"{MESES[int(m) - 1]} {y}"
     total = 0
+    nota = Path(lote) / "revisado.txt"
+    revisado = nota.read_text(encoding="utf-8").strip() if nota.exists() else mes
     for src in sorted(Path(lote).glob("*.md")):
         site = src.stem
         domain = SITES[site]["domain"]
@@ -104,7 +116,7 @@ def main(lote, fecha):
                     rel.append({"slug": s, "label": re.sub(r"<[^>]+>", "", h1).strip()})
             a["related"] = rel
             a["cta_title"], a["cta_desc"], a["cta_btn"] = CTA[site]
-            a["footer_note"] = AVISO.format(mes)
+            a["footer_note"] = AVISO.format(revisado)
 
         index_path = blog / "index.html"
         sitemap_path = blog.parent / "sitemap.xml"

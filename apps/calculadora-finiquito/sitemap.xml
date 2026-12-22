@@ -306,4 +306,19 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://calculadora-finiquito.es/metodologia.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://calculadora-finiquito.es/glosario.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://calculadora-finiquito.es/sobre-nosotros.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
 </urlset>

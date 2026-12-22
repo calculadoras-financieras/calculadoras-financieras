@@ -114,8 +114,8 @@
   {
     "id": "task-irpf-2027",
     "title": "Actualizar datos fiscales IRPF 2027",
-    "description": "Revisar tramos IRPF, bases SS, pensión máxima, SMI en BOE y actualizar todos los HTMLs. Previsión enero 2027.",
-    "dueDate": "2026-12-25",
+    "description": "Calculadoras actualizadas a 2027 en dev (diciembre 2026). Pendiente en enero 2027: confirmar en la Orden de cotización la base máxima (5.340,90 €) y los tipos, y revisar las escalas autonómicas cuando la AEAT publique las de 2026/2027.",
+    "dueDate": "2027-02-05",
     "priority": "alta",
     "completed": false
   }

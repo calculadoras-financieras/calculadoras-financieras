@@ -121,6 +121,7 @@ d: Tanteo, retracto y continuidad del contrato: qué revisar antes de comprar un
 b: Compraventa
 r: certificado-energetico-ite-comprar-vivienda, comprar-para-alquilar-hipoteca-cuentas, nota-simple-antes-de-comprar
 Comprar un piso alquilado no expulsa al inquilino. **El contrato puede continuar y el arrendatario puede tener derecho preferente de compra**, con las excepciones de la Ley de Arrendamientos Urbanos y según lo pactado.
+El Real Decreto-ley 29/2026 introdujo además medidas sobre arrendamientos y sobre la compra de determinadas viviendas. Antes de firmar, consulta el texto vigente, porque puede cambiar.
 ## Tanteo y retracto
 Cuando corresponde, el vendedor debe notificar al inquilino las condiciones de la venta y este dispone de 30 días naturales para igualar. Si no se notifica bien, puede ejercer el retracto después. El derecho puede haberse renunciado en ciertos contratos; hay que leerlo. También hay reglas propias para la venta de edificios completos y para algunas viviendas protegidas.
 ## Qué pedir al vendedor

@@ -49,8 +49,7 @@
 
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VG8GK7M31B"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());gtag('config','G-VG8GK7M31B',{anonymize_ip:true});</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});if(localStorage.getItem('ck')==='y')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-VG8GK7M31B');</script>
 
 <!-- Google AdSense -->
 <!-- ADSENSE PENDIENTE APROBACIÓN
@@ -369,7 +368,7 @@ html{background:#1b2838}
       <div class="card-title">⚙️ Tu contrato</div>
       <div class="field"><label>Salario bruto anual <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Tu retribución bruta anual total antes de retenciones. Lo encuentras en la última nómina del año o en tu contrato.</span></span></label><div class="input-wrap"><input type="number" id="s-bruto" value="30000" min="0"><span class="unit">€</span></div></div>
       <div class="field"><label>Número de pagas <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Total de pagas al año. Lo habitual son 14 (12 ordinarias + 2 extras). Algunos convenios tienen 12 pero con el salario extra prorrateado.</span></span></label><div class="input-wrap"><select id="s-pagas"><option value="12">12 pagas</option><option value="14" selected>14 pagas</option></select></div></div>
-      <div class="field"><label>Comunidad Autónoma <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Donde tienes tu domicilio fiscal el 31 de diciembre. Puede suponer hasta 4 puntos de diferencia en el IRPF.</span></span></label><div class="input-wrap"><select id="s-ccaa">
+      <div class="field"><label>Comunidad Autónoma <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Con carácter general, la comunidad donde hayas residido más días del año. Cambia la escala autonómica del IRPF.</span></span></label><div class="input-wrap"><select id="s-ccaa">
         <option value="mad">Madrid</option>
         <option value="and">Andalucía</option>
         <option value="cat">Cataluña</option>
@@ -388,7 +387,7 @@ html{background:#1b2838}
         <option value="ast">Asturias</option>
         <option value="cnt">Cantabria</option>
       </select></div></div>
-      <div class="field"><label>Situación familiar <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Tu estado civil y número de hijos. Afecta al mínimo personal y familiar, que reduce la base imponible del IRPF.</span></span></label><div class="input-wrap"><select id="s-familia"><option value="soltero">Soltero/a sin hijos</option><option value="casado">Casado/a sin hijos</option><option value="hijo1">1 hijo</option><option value="hijo2">2 hijos</option><option value="hijo3p">3 o más hijos</option></select></div></div>
+      <div class="field"><label>Situación familiar <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Número de hijos, repartido al 50 % con el otro progenitor. No se calcula la declaración conjunta.</span></span></label><div class="input-wrap"><select id="s-familia"><option value="soltero">Soltero/a sin hijos</option><option value="casado">Casado/a sin hijos</option><option value="hijo1">1 hijo</option><option value="hijo2">2 hijos</option><option value="hijo3p">3 o más hijos</option></select></div></div>
       <div class="toggle-row"><span>¿Tienes dos o más pagadores?</span><label class="toggle"><input type="checkbox" id="s-2pagadores"><span class="toggle-slider"></span></label></div>
       <div class="section-sub">Discapacidad</div>
       <div class="dis-section">
@@ -420,20 +419,20 @@ html{background:#1b2838}
   <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px">
     <a href="blog/como-calcular-salario-neto-espana-2026.html" style="display:block;background:var(--surface,#253545);border:1px solid var(--border,#3d5470);border-radius:12px;padding:20px;text-decoration:none;transition:border-color .2s,transform .2s;color:inherit" onmouseover="this.style.borderColor='var(--gold,#00e5a8)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border,#3d5470)';this.style.transform=''">
       <div style="font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--gold,#00e5a8);margin-bottom:8px">Guía</div>
-      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Cómo calcular tu salario neto en España en 2026</div>
-      <div style="font-size:.82rem;color:var(--text-dim,#c8dce8)">Deducciones de IRPF y Seguridad Social explicadas paso a paso</div>
+      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Cómo calcular tu salario neto en España en 2027</div>
+      <div style="font-size:.82rem;color:var(--text-dim,#c8dce8)">Cotizaciones e IRPF de 2027 explicados paso a paso</div>
       <div style="margin-top:12px;font-size:.8rem;color:var(--gold,#00e5a8);font-weight:600">Leer guía →</div>
     </a>
     <a href="blog/salario-bruto-vs-salario-neto.html" style="display:block;background:var(--surface,#253545);border:1px solid var(--border,#3d5470);border-radius:12px;padding:20px;text-decoration:none;transition:border-color .2s,transform .2s;color:inherit" onmouseover="this.style.borderColor='var(--gold,#00e5a8)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border,#3d5470)';this.style.transform=''">
       <div style="font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--gold,#00e5a8);margin-bottom:8px">Fundamentos</div>
-      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Salario bruto vs salario neto: conceptos básicos explicados</div>
-      <div style="font-size:.82rem;color:var(--text-dim,#c8dce8)">Qué es cada término y por qué la diferencia puede ser del 25-35%</div>
+      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Salario bruto y salario neto: diferencias en 2027</div>
+      <div style="font-size:.82rem;color:var(--text-dim,#c8dce8)">Qué es cada término y qué se descuenta entre uno y otro</div>
       <div style="margin-top:12px;font-size:.8rem;color:var(--gold,#00e5a8);font-weight:600">Leer fundamentos →</div>
     </a>
     <a href="blog/salario-minimo-interprofesional-smi-2026.html" style="display:block;background:var(--surface,#253545);border:1px solid var(--border,#3d5470);border-radius:12px;padding:20px;text-decoration:none;transition:border-color .2s,transform .2s;color:inherit" onmouseover="this.style.borderColor='var(--gold,#00e5a8)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border,#3d5470)';this.style.transform=''">
       <div style="font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--gold,#00e5a8);margin-bottom:8px">Referencia</div>
-      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Salario Mínimo Interprofesional (SMI) en 2026: cuantía y neto</div>
-      <div style="font-size:.82rem;color:var(--text-dim,#c8dce8)">El SMI actualizado, su equivalente neto y cómo afecta a tu nómina</div>
+      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Salario mínimo interprofesional: cómo funciona</div>
+      <div style="font-size:.82rem;color:var(--text-dim,#c8dce8)">1.221 € en 2026 y 1.286 € en 14 pagas desde 2027</div>
       <div style="margin-top:12px;font-size:.8rem;color:var(--gold,#00e5a8);font-weight:600">Leer referencia →</div>
     </a>
   </div>
@@ -465,7 +464,7 @@ gap:16px;flex-wrap:wrap;box-shadow:0 -4px 32px rgba(0,0,0,.6)">
 <div style="flex:1;min-width:260px">
   <p style="margin:0 0 3px;font-size:13px;font-weight:600;color:#e8e8f0">🍪 Cookies y privacidad</p>
   <p style="margin:0;font-size:12px;color:#8888aa;line-height:1.55">
-    Usamos cookies de Google Analytics y AdSense para estadísticas y publicidad relevante.
+    Con tu permiso usamos cookies de Google Analytics para estadísticas.
     Todo el cálculo es local — ningún dato financiero tuyo sale de tu navegador.
     <a href="/cookies.html" style="color:#c9a84c;text-decoration:none">Política de cookies</a> ·
     <a href="/privacidad.html" style="color:#c9a84c;text-decoration:none">Privacidad</a>
@@ -480,8 +479,8 @@ gap:16px;flex-wrap:wrap;box-shadow:0 -4px 32px rgba(0,0,0,.6)">
 </div>
 <script>
 (function(){if(!localStorage.getItem('ck'))document.getElementById('cb').style.display='flex';})();
-function ckYes(){localStorage.setItem('ck','y');document.getElementById('cb').style.display='none';}
-function ckNo(){localStorage.setItem('ck','n');document.getElementById('cb').style.display='none';}
+function ckYes(){localStorage.setItem('ck','y');gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});document.getElementById('cb').style.display='none';}
+function ckNo(){localStorage.setItem('ck','n');gtag('consent','update',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});document.getElementById('cb').style.display='none';}
 </script>
 
 <!-- ── JavaScript compartido ─────────────── -->
@@ -591,7 +590,7 @@ function irpfTrabajo(o){
   else if(previo<=17673.52)red=7302-1.75*(previo-14852);
   else if(previo<19747.5)red=2364.34-1.14*(previo-17673.52);
   const rn=Math.max(0,previo-gastos-Math.max(0,red));
-  const plan=Math.max(0,Math.min(o.plan||0,1500,previo*0.3,rn));
+  const plan=Math.max(0,Math.min(o.plan||0,1500,(previo-gastos)*0.3,rn));
   const base=rn-plan;
   const minimo=m=>{
     let v=m.c;

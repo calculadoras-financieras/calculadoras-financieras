@@ -290,9 +290,9 @@ Cuando pagas menos de lo que debes, el orden de aplicación cambia cuánto sigue
 ## Ejemplo
 Debes 600 €: 200 € de cada una de tres cuotas atrasadas, más 10 € de demora. Ingresas 400 €.
 | Imputación posible | Queda pendiente |
-| Demora y dos cuotas antiguas (10 + 390) | 210 € |
-| Dos cuotas recientes | 200 € de la más antigua y 10 € |
-La primera opción cierra los atrasos más antiguos, que es lo que reduce el riesgo de vencimiento anticipado y el tiempo en mora.
+| Demora, la cuota más antigua y parte de la siguiente (10 + 200 + 190) | 10 € de la segunda y 200 € de la tercera |
+| Las dos cuotas más recientes (200 + 200) | 200 € de la más antigua y 10 € de demora |
+La primera opción reduce los atrasos más antiguos, que es lo que reduce el riesgo de vencimiento anticipado y el tiempo en mora.
 ## Cómo indicar el destino
 Escribe en el concepto de la transferencia el número de contrato y la cuota concreta, y envía además un correo al prestamista: "Este pago corresponde a la cuota de enero". Guarda el justificante.
 ## Amortización anticipada

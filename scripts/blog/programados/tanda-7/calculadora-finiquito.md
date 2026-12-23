@@ -235,7 +235,7 @@ f: et, lgss
 d: El despido disciplinario debe ser escrito, con hechos y fecha. Cómo dejar constancia y por qué el plazo de 20 días no espera.
 b: Despido verbal
 r: carta-despido-que-debe-incluir-2026, diferencia-despido-procedente-improcedente, plazos-reclamar-finiquito-despido
-El despido disciplinario **debe notificarse por escrito**, con los hechos que lo motivan y la fecha de efectos. Si te dicen «no vuelvas» de palabra o con un mensaje sin esos datos, el defecto de forma lo hace atacable como **improcedente**. Pero no pienses que así no cuenta: el plazo de 20 días hábiles corre desde que se produce.
+El despido disciplinario **debe notificarse por escrito**, con los hechos que lo motivan y la fecha de efectos. Si te dicen «no vuelvas» de palabra o con un mensaje sin esos datos, el defecto de forma lo hace atacable como **improcedente**. Además, el despido disciplinario exige dar antes la posibilidad de defenderse (audiencia previa, según el Tribunal Supremo desde noviembre de 2024). Pero no pienses que así no cuenta: el plazo de 20 días hábiles corre desde que se produce.
 ## Qué hacer las primeras 48 horas
 - Acude al trabajo a la hora habitual y, si no te dejan entrar, busca testigos.
 - Envía un burofax pidiendo que aclaren tu situación.

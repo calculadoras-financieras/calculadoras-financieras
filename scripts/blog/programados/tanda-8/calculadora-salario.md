@@ -218,8 +218,8 @@ En un expediente de regulación temporal de empleo, la empresa deja de pagar la 
 | Concepto | Tiempo trabajado | Tiempo suspendido |
 | Salario | Empresa | Prestación, si hay derecho |
 | Cuota empresarial | Empresa | Empresa, con las exoneraciones que correspondan |
-| Cuota del trabajador | Se descuenta en nómina | 73,50 % la gestora y 26,50 % de la prestación |
-El reparto de la última fila es el que prevé la Ley General de la Seguridad Social para la prestación contributiva por desempleo.
+| Cuota del trabajador | Se descuenta en nómina | La ingresa la entidad gestora, descontándola de la prestación |
+La última fila sigue el artículo 273 de la Ley General de la Seguridad Social para la prestación contributiva por desempleo.
 ## Ejemplo de reducción del 50 %
 Sueldo de 2.000 € al mes. Con la jornada a la mitad, la nómina recoge 1.000 € de salario y sus descuentos, unos 65,20 € al 6,52 %. La prestación por la otra mitad no la calcula la empresa y tiene sus propios porcentajes y topes, que conviene consultar en el SEPE.
 ## Bases de cotización

@@ -151,11 +151,16 @@ def main(lote, fecha):
         index = re.sub(r'(<span class="header-count">)\d+', rf"\g<1>{cards}", index)
         lista = []
         for pos, (slug, titulo) in enumerate(re.findall(r'href="([^"/]+)\.html" class="article-link">.*?<h2 class="article-title">(.*?)</h2>', index, re.S), 1):
-            item = {"@type": "ListItem", "position": pos, "name": html.unescape(titulo.strip()), "url": f"https://{domain}/blog/{slug}.html"}
-            lista.append("      " + json.dumps(item, ensure_ascii=False))
-        bloque = '"itemListElement": [\n' + ",\n".join(lista) + "\n    ]"
-        index = re.sub(r'"itemListElement"\s*:\s*\[.*?\n[ \t]*\]', lambda _: bloque, index, count=1, flags=re.S)
-        index = re.sub(r'("numberOfItems"\s*:\s*)\d+', rf"\g<1>{len(lista)}", index, count=1)
+            lista.append({"@type": "ListItem", "position": pos, "name": html.unescape(titulo.strip()), "url": f"https://{domain}/blog/{slug}.html"})
+
+        def actualiza(m):
+            datos = json.loads(m[2])
+            if datos.get("@type") != "ItemList":
+                return m[0]
+            datos["itemListElement"], datos["numberOfItems"] = lista, len(lista)
+            return m[1] + json.dumps(datos, ensure_ascii=False, indent=2) + m[3]
+
+        index = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', actualiza, index, flags=re.S)
         index_path.write_text(index, encoding="utf-8", newline="\n")
         sitemap_path.write_text(sitemap, encoding="utf-8", newline="\n")
         print(f"{site}: {len(arts)} en lote, {cards} tarjetas en el índice")

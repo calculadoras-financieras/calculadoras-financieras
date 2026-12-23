@@ -256,7 +256,7 @@ b: Modelo 130
 r: irpf-2025-autonomos, autonomo-obligado-a-declarar-renta, irpf-gastos-deducibles-trabajo-autonomo
 El modelo 130 es un anticipo del IRPF que el autónomo en estimación directa ingresa cada trimestre. En la declaración anual se calcula la cuota real y se restan esos pagos: si anticipaste de más, se devuelve.
 ## Cómo se calcula cada trimestre
-Se toma el **20 % del rendimiento neto acumulado** desde el 1 de enero hasta el final del trimestre y se restan los pagos anteriores y las retenciones soportadas en actividades profesionales.
+En 2026 se toma el **20 % del rendimiento neto acumulado** desde el 1 de enero hasta el final del trimestre y se restan los pagos anteriores y las retenciones soportadas en actividades profesionales. Desde 2027 el RDL 43/2026 baja el porcentaje al 19 % en estimación directa cuando la cifra de negocios es inferior a 250.000 € y añade nuevos supuestos de exención.
 ## Ejemplo sin retenciones
 | Trimestre | Rendimiento acumulado | 20 % | Pagos previos | A ingresar |
 | Primero | 6.000 € | 1.200 € | 0 € | 1.200 € |
@@ -273,7 +273,7 @@ En el año de inicio se atiende a los ingresos del periodo al que se refiere el 
 Comprueba que la suma de los pagos coincide con los justificantes, porque el borrador no siempre los refleja todos. Las retenciones de clientes van en su propia casilla: no las sumes a los pagos fraccionados ni las restes dos veces.
 Si no presentaste algún trimestre, la declaración anual no lo arregla por sí sola: esa obligación puede regularizarse con su recargo.
 ## Consejo de gestión
-El 20 % es un porcentaje fijo. Si tu marginal real es superior, aparta dinero adicional para junio; si es inferior, sabes que vendrá una devolución.
+El porcentaje del pago fraccionado no depende de tu tramo. Si tu marginal real es superior, aparta dinero adicional para junio; si es inferior, sabes que vendrá una devolución.
 ## Efecto de un trimestre flojo
 El cálculo es acumulado, así que una pérdida posterior corrige lo anticipado. Si hasta junio ganaste 14.000 € e ingresaste 2.800 €, y en septiembre el acumulado baja a 11.000 €, el 20 % son 2.200 €. Como ya pagaste más, el tercer trimestre no tiene ingreso, y el exceso se tiene en cuenta al acabar el año.
 ## Justificantes
@@ -315,7 +315,7 @@ Una comida de 35 € en España sin pernocta solo permite deducir 26,67 €.
 - Factura o justificante a tu nombre.
 - Registro en los libros.
 - Relación real con los ingresos.
-En la estimación directa simplificada hay además un porcentaje global por provisiones y gastos de difícil justificación; para 2026 se ha modificado, así que comprueba el vigente antes de aplicarlo.
+En la estimación directa simplificada hay además un porcentaje global por provisiones y gastos de difícil justificación; para 2026 es del 10 %, con un máximo de 3.000 € (RDL 43/2026). La subida está prevista solo para ese año.
 ## Teléfono y vehículo
 Si tienes una línea de móvil exclusiva para la actividad, puede justificarse como gasto íntegro. Con una línea compartida, la afectación parcial es más difícil de sostener. El vehículo es aún más exigente: salvo en actividades concretas, como el transporte, se requiere uso exclusivo para que sus gastos sean deducibles en IRPF.
 ## Ejemplo de resumen anual

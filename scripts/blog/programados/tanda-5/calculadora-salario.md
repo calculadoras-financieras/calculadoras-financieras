@@ -8,8 +8,7 @@ Durante el periodo de prueba cobras lo mismo y tienes los mismos derechos que el
 | Técnicos titulados | 6 meses |
 | Resto, empresas de 25 personas o más | 2 meses |
 | Resto, empresas de menos de 25 | 3 meses |
-| Temporal de 6 meses o más | 1 mes |
-| Temporal de menos de 6 meses | Reducido en proporción |
+| Contrato temporal de hasta 6 meses | 1 mes, salvo que el convenio disponga otra cosa |
 El convenio colectivo puede justificar una duración superior en algunos supuestos. No cabe pactar prueba si ya desempeñaste las mismas funciones en la empresa.
 ## Qué cobras
 El salario pactado, con sus pagas extra devengadas y las vacaciones generadas. No existe un sueldo de prueba rebajado por el mero hecho de estar en él. Con 24.000 € anuales, dos meses de trabajo generan unos 4.000 € brutos, contando la parte proporcional de las pagas.
@@ -111,7 +110,7 @@ Un permiso retribuido es una ausencia justificada que no te descuentan del sueld
 | Fallecimiento de otros familiares hasta segundo grado | 3 días laborables, 2 más con desplazamiento |
 | Traslado del domicilio habitual | 1 día |
 | Deber público inexcusable | El tiempo indispensable |
-El de hospitalización alcanza a parientes hasta segundo grado y a quien conviva contigo y necesite tus cuidados. El de fallecimiento puede iniciarse dentro de las cuatro semanas siguientes.
+El de hospitalización alcanza a parientes hasta segundo grado y a quien conviva contigo y necesite tus cuidados. El de fallecimiento puede iniciarse dentro de las cuatro semanas siguientes. La duración de 10 días rige desde el 26 de noviembre de 2026 (Real Decreto-ley 42/2026, convalidado el 22 de diciembre).
 ## Cómo se refleja en la nómina
 No debe aparecer descuento. Si cobras pluses ligados a la presencia o al turno, revisa cómo los trata el convenio durante el permiso. Con 1.800 € mensuales, cinco días no justificados podrían suponer un descuento de unos 300 € sobre una base de 30 días; con un permiso reconocido, ese descuento es cero.
 ## Cómo pedirlo

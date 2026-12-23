@@ -290,7 +290,7 @@ f: lirpf, tesoro, aeat
 d: El límite de 1.600 euros para intereses, dividendos y fondos, las ganancias sin retención y cuándo conviene declarar aunque no sea obligatorio.
 b: Declaración de la renta
 r: retencion-19-por-ciento-inversiones, compensar-perdidas-de-anos-anteriores-irpf, intereses-cuenta-remunerada-irpf
-Si tus únicas rentas, aparte de un sueldo que no obliga a declarar, son **intereses, dividendos y ganancias con retención que suman como máximo 1.600 € al año**, por ese lado no estás obligado a presentar la renta. Las ganancias sin retención, como la venta de acciones, no entran en esa excepción.
+Si tus únicas rentas, aparte de un sueldo que no obliga a declarar, son **intereses, dividendos y ganancias con retención que suman como máximo 1.600 € al año**, por ese lado no estás obligado a presentar la renta. Las ganancias sin retención, como la venta de acciones, no entran en esa excepción. Los rendimientos de Letras del Tesoro, que tampoco llevan retención, tienen otro límite conjunto de 1.000 € con las rentas inmobiliarias imputadas y ciertas subvenciones.
 ## Qué cuenta dentro de los 1.600 €
 Se suman los importes brutos de:
 - Intereses de cuentas y depósitos.

@@ -8,9 +8,9 @@ Desde que se aplica el régimen de estos prestamistas y hasta que haya desarroll
 - Comisión de apertura y estudio: máximo **15 €**.
 - En créditos repetidos: comisión máxima de **10 €**.
 - Interés mensual: máximo **6 puntos**.
-Además, el coste total no podrá superar el que tendría un crédito del mismo importe a doce meses con el tipo máximo del segmento correspondiente. Se considera recurrente, al menos, el nuevo crédito concedido dentro de los 30 días siguientes a haber devuelto otro del mismo prestamista.
+La norma prevé además que el coste total no supere el que tendría un crédito del mismo importe a doce meses con el tipo del segmento correspondiente, un cálculo que depende de los datos que publique el Banco de España y de su desarrollo. Se considera recurrente, al menos, el nuevo crédito concedido dentro de los 30 días siguientes a haber devuelto otro del mismo prestamista.
 ## Sigue siendo caro
-Un 6 % mensual no es poco. Sobre 300 € a un mes, el interés máximo serían 18 €, más la comisión de hasta 15 €: 33 € por 30 días, sujeto además al tope de coste total, que puede reducirlo. Encadenando renovaciones, la cifra se multiplica.
+Un 6 % mensual no es poco. Sobre 300 € a un mes, el interés máximo serían 18 €, más la comisión de hasta 15 €: 33 € por 30 días. Encadenando renovaciones, la cifra se multiplica.
 | Si necesitas | Antes de un crédito rápido |
 | 300 € hasta cobrar | Pedir aplazamiento del recibo |
 | 500 € para una avería | Anticipo de nómina en la empresa |

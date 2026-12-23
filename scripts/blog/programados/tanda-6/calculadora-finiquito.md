@@ -362,7 +362,7 @@ Además, el contrato por circunstancias de la producción tiene una duración m�
 | Segundo | 7 meses |
 | Interrupción | 1 mes |
 | Tercero | 5 meses |
-En los 23 meses transcurridos hay 20 meses contratados: se superan los 18.
+En los 23 meses transcurridos hay 20 meses contratados: se superan los 18. El ejemplo sirve para contar: un contrato de 8 o 7 meses solo es válido si el convenio sectorial amplía la duración máxima.
 ## La diferencia en dinero
 Salario de 21.900 euros (60 euros al día) y 20 meses computables.
 - Como fin de contrato del último temporal, de 5 meses: 12 días por año, unos 5 días, 300 euros.

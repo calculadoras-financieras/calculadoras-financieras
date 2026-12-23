@@ -107,7 +107,7 @@ Identifica la solicitud y su fecha, pide expresamente la intervención humana, i
 Supón que pides 9.000 € a 48 meses al 9 %, con cuota de 223,97 €. El sistema considera tus ingresos en 1.400 € porque solo leyó la nómina base, pero cobras 1.700 € sumando un complemento fijo. La cuota pasa de representar el 16,0 % al 13,2 % de los ingresos. No asegura la aprobación, pero es un dato relevante que una persona puede comprobar.
 ## Protege tus datos
 Entrega solo la documentación relacionada con tu capacidad de pago. No tienes que ceder claves bancarias por mensaje ni datos de salud o ideología. Si una web pide tu contraseña, abandona el proceso y verifica quién está detrás.
-Si no respondan o no aclaren la decisión, reclama ante el servicio de atención al cliente. También tienes los derechos de protección de datos para acceder y rectificar tu información.
+Si no responden o no aclaren la decisión, reclama ante el servicio de atención al cliente. También tienes los derechos de protección de datos para acceder y rectificar tu información.
 ## Qué errores suelen esconder las puntuaciones
 Un sistema puede penalizar un cambio de domicilio reciente, una antigüedad laboral corta que en realidad es un traslado dentro del mismo grupo, o un ingreso que entra en varias cuentas. También puede contar como deuda viva una tarjeta con límite alto que no utilizas.
 Antes de pedir la revisión, prepara una respuesta para cada caso:
@@ -136,6 +136,7 @@ Los anuncios de préstamos tienen límites. El Real Decreto-ley 44/2026, desde e
 Por tanto, un anuncio que prometa que da igual estar en un fichero es una señal de alarma, no una ventaja.
 ## Lo que debe acompañar a un precio
 Si el anuncio menciona un tipo o cualquier cifra de coste, debe indicar el tipo deudor y los gastos, el importe total del crédito, la TAE y, cuando proceda, duración, cuotas, precio al contado e importe total adeudado. Hay excepciones para créditos muy pequeños, gratuitos o de muy corta duración en parte de estos datos.
+La publicidad debe incluir además una advertencia destacada: «Atención: pedir un crédito implica una obligación de pago. Asegúrese de conocer el coste total del préstamo y de poder devolverlo antes de contratarlo». Si el crédito no tiene coste, puede usarse una versión más corta.
 ## Lee el ejemplo, no el titular
 Un titular como "desde 99 € al mes" no dice casi nada. Estos tres préstamos cuestan lo siguiente:
 | Préstamo | Cuota | Total |
@@ -178,7 +179,7 @@ Para contratar un crédito o un producto añadido hace falta un acto afirmativo 
 ## Qué no es crédito no solicitado
 La publicidad y las ofertas en una relación comercial o en la tienda están permitidas. Lo que se exige es que seas tú quien active o acepte el crédito, por ejemplo con un botón claro o una firma electrónica.
 ## El coste de un extra que no viste
-Un seguro de 8 € al mes parece poco. En un préstamo a 60 meses son 480 €. Si el préstamo es de 6.000 € al 8 %, con cuota de 146,48 € a 48 meses, un cargo de 8 € en ese plazo añade 384 € a los 1.030,92 € de intereses: un 37 % más de coste.
+Un seguro de 8 € al mes parece poco. En un préstamo a 60 meses son 480 €. En uno de 6.000 € al 8 % a 48 meses, con cuota de 146,48 €, ese cargo añade 384 € a los 1.030,92 € de intereses: un 37 % más de coste.
 ## Si detectas algo así
 - Guarda capturas del proceso y los documentos firmados.
 - Comunica por escrito que no consentiste y pide la anulación y devolución.

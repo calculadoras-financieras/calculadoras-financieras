@@ -42,7 +42,7 @@ Si detectas un fallo en tu pensión reconocida, puedes pedir la revisión. Cuand
 | Partos o cuidado de hijos sin computar | Libro de familia |
 | Complemento de brecha de género ausente | Número de hijos en la resolución |
 | Situación familiar mal declarada | Cónyuge a cargo y rentas |
-**Ejemplo.** La resolución usa 35 años y 6 meses en lugar de 36 años. Con la escala de 2027, la diferencia son 6 meses a 0,19 puntos, 1,14 puntos. Sobre una base reguladora de 2.000 €, 22,80 € por paga, unos 319 € al año. Si pides la revisión dos años tarde, puedes perder más de 500 € de atrasos.
+**Ejemplo.** La resolución usa 35 años y 6 meses en lugar de 36 años. Con la escala de 2027, en esos 6 meses hay 2 al 0,19 % y 4 al 0,18 %: 1,10 puntos. Sobre una base reguladora de 2.000 €, 22 € por paga, 308 € al año. Si pides la revisión dos años tarde, puedes perder más de 500 € de atrasos.
 ## Cómo hacerlo
 1. Lee la resolución completa: base, porcentaje, años y complementos.
 2. Reproduce el cálculo con tus documentos.
@@ -54,7 +54,7 @@ La resolución señala el plazo para interponer la reclamación previa; si lo de
 Si hay cotizaciones en varios países, regímenes mezclados o periodos anteriores a la informatización de los registros, un profesional puede ahorrar tiempo. Las oficinas de la Seguridad Social también orientan sin coste.
 **Guarda siempre.** Copia de la solicitud, justificante de registro y respuesta. Sin ellos es difícil demostrar la fecha a partir de la cual corresponden los atrasos.
 ## Antes de reclamar, descarta explicaciones normales
-Muchas diferencias con la simulación no son errores. Las bases antiguas se actualizan solo hasta 25 meses antes, se descartan las peores mensualidades, puede aplicarse el tope máximo o los incrementos salariales de los dos últimos años que superen el convenio quedan fuera. También es posible que la entidad haya aplicado la fórmula anterior de base reguladora por ser más favorable, con un periodo distinto del que tú usaste.
+Muchas diferencias con la simulación no son errores. Las bases de los 24 últimos meses computables no se actualizan con el IPC, se descartan las peores mensualidades, puede aplicarse el tope máximo o los incrementos salariales de los dos últimos años que superen el convenio quedan fuera. También es posible que la entidad haya aplicado la fórmula anterior de base reguladora por ser más favorable, con un periodo distinto del que tú usaste.
 Haz una tabla con tres columnas: dato de la resolución, dato que tú esperabas y documento que lo prueba. Si la tercera columna está vacía, consigue primero el justificante. Una reclamación concreta, que señale el mes, la empresa y la cifra discutida, se resuelve mejor que un escrito genérico de disconformidad. Pide también copia del detalle de cálculo si la resolución no lo incluye con suficiente claridad.
 ? ¿Un error aritmético de la Seguridad Social tiene límite de tres meses?
 = La regla de retroactividad máxima no se aplica a la rectificación de errores materiales, de hecho o aritméticos.
@@ -212,7 +212,7 @@ Los pensionistas tributan por su pensión como rendimiento del trabajo, pero a p
 La parte autonómica añade su propio ahorro, que depende de la comunidad.
 ## Otros elementos que puedes aplicar
 Como rendimiento del trabajo, la pensión admite los 2.000 € de gastos generales y, si las rentas son bajas, la reducción por rendimientos del trabajo: 7.302 € hasta 14.852 € de rendimiento neto, decreciendo hasta desaparecer en 19.747,5 €, siempre que las otras rentas no exentas no superen 6.500 €.
-**Ejemplo de reducción.** Pensionista de 68 años con 14.000 € de pensión anual y sin otras rentas. Tras restar 2.000 €, el rendimiento neto previo es de 12.000 €, dentro del primer tramo de la reducción: se restan 7.302 €, y la base queda en 4.698 €, por debajo del mínimo de 6.700 €. En este supuesto la cuota sería cero.
+**Ejemplo de reducción.** Pensionista de 68 años con 14.000 € de pensión anual y sin otras rentas. Para calcular la reducción se toma el rendimiento neto antes de los 2.000 € de otros gastos, 14.000 €, dentro del primer tramo. Se restan los 2.000 € y los 7.302 € de la reducción, y la base queda en 4.698 €, por debajo del mínimo de 6.700 €. En este supuesto la cuota sería cero.
 ## Qué revisar
 1. Que tu edad y situación familiar consten correctamente.
 2. La retención aplicada a la pensión.

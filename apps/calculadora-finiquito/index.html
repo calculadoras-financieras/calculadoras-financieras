@@ -49,8 +49,7 @@
 
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VG8GK7M31B"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());gtag('config','G-VG8GK7M31B',{anonymize_ip:true});</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});if(localStorage.getItem('ck')==='y')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-VG8GK7M31B');</script>
 
 <!-- Google AdSense -->
 <!-- ADSENSE PENDIENTE APROBACIÓN
@@ -486,7 +485,7 @@ html{background:#1b2838}
   <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px">
     <a href="blog/como-calcular-finiquito-espana.html" style="display:block;background:var(--surface,#253545);border:1px solid var(--border,#3d5470);border-radius:12px;padding:20px;text-decoration:none;transition:border-color .2s,transform .2s;color:inherit" onmouseover="this.style.borderColor='var(--gold,#00e5a8)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border,#3d5470)';this.style.transform=''">
       <div style="font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--gold,#00e5a8);margin-bottom:8px">Guía</div>
-      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Cómo calcular tu finiquito paso a paso en España (Guía 2026)</div>
+      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Cómo calcular tu finiquito paso a paso en España (Guía 2027)</div>
       <div style="font-size:.82rem;color:var(--text-dim,#c8dce8)">Todo lo que incluye el finiquito y cómo verificar que está correcto</div>
       <div style="margin-top:12px;font-size:.8rem;color:var(--gold,#00e5a8);font-weight:600">Leer guía →</div>
     </a>
@@ -498,7 +497,7 @@ html{background:#1b2838}
     </a>
     <a href="blog/finiquito-baja-voluntaria.html" style="display:block;background:var(--surface,#253545);border:1px solid var(--border,#3d5470);border-radius:12px;padding:20px;text-decoration:none;transition:border-color .2s,transform .2s;color:inherit" onmouseover="this.style.borderColor='var(--gold,#00e5a8)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border,#3d5470)';this.style.transform=''">
       <div style="font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--gold,#00e5a8);margin-bottom:8px">Guía práctica</div>
-      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Finiquito por baja voluntaria: qué puedes esperar en 2026</div>
+      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Finiquito por baja voluntaria: qué puedes esperar en 2027</div>
       <div style="font-size:.82rem;color:var(--text-dim,#c8dce8)">Qué se cobra si eres tú quien decide irse de la empresa</div>
       <div style="margin-top:12px;font-size:.8rem;color:var(--gold,#00e5a8);font-weight:600">Leer guía práctica →</div>
     </a>
@@ -546,8 +545,8 @@ gap:16px;flex-wrap:wrap;box-shadow:0 -4px 32px rgba(0,0,0,.6)">
 </div>
 <script>
 (function(){if(!localStorage.getItem('ck'))document.getElementById('cb').style.display='flex';})();
-function ckYes(){localStorage.setItem('ck','y');document.getElementById('cb').style.display='none';}
-function ckNo(){localStorage.setItem('ck','n');document.getElementById('cb').style.display='none';}
+function ckYes(){localStorage.setItem('ck','y');gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});document.getElementById('cb').style.display='none';}
+function ckNo(){localStorage.setItem('ck','n');gtag('consent','update',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});document.getElementById('cb').style.display='none';}
 </script>
 
 <!-- ── JavaScript compartido ─────────────── -->
@@ -657,7 +656,7 @@ function irpfTrabajo(o){
   else if(previo<=17673.52)red=7302-1.75*(previo-14852);
   else if(previo<19747.5)red=2364.34-1.14*(previo-17673.52);
   const rn=Math.max(0,previo-gastos-Math.max(0,red));
-  const plan=Math.max(0,Math.min(o.plan||0,1500,previo*0.3,rn));
+  const plan=Math.max(0,Math.min(o.plan||0,1500,(previo-gastos)*0.3,rn));
   const base=rn-plan;
   const minimo=m=>{
     let v=m.c;
@@ -875,7 +874,12 @@ function finiquito(o){
   const tipoRet=salario>0?irpfTrabajo({bruto:salario,ccaa:'ret'}).cuota/salario:0;
   const retencion=baseTributable*tipoRet;
   const totalBruto=importeVac+importePagas+salPend+indemnizacion;
-  return{vacCorr,vacPend,importeVac,importePagas,salPend,indemnizacion,exenta,diasInd,detalle,meses,baseTributable,tipoRet,retencion,totalNeto:totalBruto-retencion};
+  // Cotización del trabajador (6,52 %, indefinido): días del mes (la base ya lleva la prorrata de pagas)
+  // y vacaciones no disfrutadas (liquidación complementaria). La indemnización legal no cotiza.
+  const fracMes=diasEntre(iniMes,fin)/new Date(y,fin.getMonth()+1,0).getDate();
+  const baseCot=Math.min(salario/12,BASE_MAX)*fracMes+Math.min(importeVac,BASE_MAX*vacPend/30);
+  const cotizacion=baseCot*(0.047+0.0155+0.001+0.0017);
+  return{vacCorr,vacPend,importeVac,importePagas,salPend,indemnizacion,exenta,diasInd,detalle,meses,baseTributable,tipoRet,retencion,cotizacion,totalNeto:totalBruto-retencion-cotizacion};
 }
 
 function calcFiniquito(){
@@ -890,6 +894,11 @@ function calcFiniquito(){
   const hoy=new Date();
   const fin=parseDate(document.getElementById('f-fin').value)||new Date(hoy.getFullYear(),hoy.getMonth(),hoy.getDate());
   if(fin<entries[0].desde){alert('La fecha de fin es anterior al inicio del contrato.');return;}
+  if(document.getElementById('f-causa').value==='erte'){
+    document.getElementById('f-result-grid').innerHTML='';
+    document.getElementById('f-insight').innerHTML='<strong>Un ERTE no extingue el contrato:</strong> no hay finiquito ni indemnización. La relación queda suspendida o la jornada reducida y, si cumples los requisitos, puedes cobrar la prestación por desempleo.';
+    showResults('f-results');return;
+  }
   const r=finiquito({inicio:entries[0].desde,fin,
     salario:entries[entries.length-1].sal,
     causa:document.getElementById('f-causa').value,
@@ -903,11 +912,12 @@ function calcFiniquito(){
     {l:'Salario pendiente',v:fmtE(r.salPend,0)},
     {l:'Indemnización',v:fmtE(r.indemnizacion,0),c:r.indemnizacion>0?'green':''},
     {l:'Retención IRPF (est.)',v:fmtE(r.retencion,0),c:'red'},
+    {l:'Seg. Social (est.)',v:fmtE(r.cotizacion,0),c:'red'},
   ]);
   const ind=r.diasInd>0
     ?`Indemnización: <strong>${fmt(r.diasInd,1)} días de salario</strong> (${r.detalle}; ${r.meses} meses de antigüedad). ${r.exenta>0?`Exentos de IRPF: <strong>${fmtE(r.exenta,0)}</strong>.`:'Tributa en el IRPF.'}`
     :'Sin indemnización por esta causa.';
-  document.getElementById('f-insight').innerHTML=`${ind} Vacaciones: te corresponden <strong>${fmt(r.vacCorr,1)} días naturales</strong> en ${fin.getFullYear()} (mínimo legal de 30 al año). Retención estimada del ${fmtP(r.tipoRet*100)} sobre ${fmtE(r.baseTributable,0)}.`;
+  document.getElementById('f-insight').innerHTML=`${ind} Vacaciones: te corresponden <strong>${fmt(r.vacCorr,1)} días naturales</strong> en ${fin.getFullYear()} (mínimo legal de 30 al año). Retención estimada del ${fmtP(r.tipoRet*100)} sobre ${fmtE(r.baseTributable,0)} y cotización del 6,52 % (contrato indefinido) sobre los días del mes y las vacaciones.${document.getElementById('f-causa').value==='mutuo_acuerdo'?' El mutuo acuerdo, en general, no da derecho a paro.':''}`;
   showResults('f-results');
 }
 

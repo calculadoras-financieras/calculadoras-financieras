@@ -326,7 +326,7 @@ Cuando una empresa debe dinero a muchos, el trabajador no es un acreedor más. E
 | Crédito | Límite | Alcance |
 | Salarios de los últimos 30 días | Doble del SMI | Por delante de todos |
 | Sobre objetos fabricados por los trabajadores | Los salarios | Mientras sigan en poder de la empresa |
-| Resto de salarios e indemnizaciones | Triple del SMI | Privilegio especial, tras los créditos con derecho real preferente |
+| Resto de salarios e indemnizaciones | Triple del SMI | Crédito singularmente privilegiado, por detrás de los créditos con derecho real preferente |
 Las indemnizaciones por despido entran en el tercer nivel en la cuantía mínima legal, calculada sobre una base que no supere el triple del salario mínimo.
 ## Las cifras de 2027
 El salario mínimo es de 1.286 euros al mes en 14 pagas y 42,87 euros al día. El doble del diario son 85,74 euros y el triple, 128,61 euros, antes de considerar la parte de pagas extra, cuyo cómputo puede requerir interpretación.

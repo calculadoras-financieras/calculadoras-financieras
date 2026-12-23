@@ -160,7 +160,7 @@ Con 36.500 euros brutos al año (100 euros diarios) y 16 años de antigüedad:
 - Importe sin tope: 32.000 euros.
 - Tope de nueve meses: 36.500 × 9 / 12 = 27.375 euros.
 - Cantidad a percibir: **27.375 euros**.
-Con 6 años de antigüedad serían 120 días, es decir, 12.000 euros, sin llegar al límite. El tope empieza a actuar a partir de unos 13 años y ocho meses.
+Con 6 años de antigüedad serían 120 días, es decir, 12.000 euros, sin llegar al límite. El tope empieza a actuar a partir de unos 13 años y nueve meses.
 ## Rescindir, impugnar o pedir la extinción por el artículo 50
 Son tres caminos distintos y conviene no confundirlos:
 - Rescindir por el artículo 41: 20 días por año, sin necesidad de sentencia sobre la causa.

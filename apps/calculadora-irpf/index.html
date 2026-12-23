@@ -28,7 +28,7 @@
   "name": "Calculadora IRPF 2027 — Renta por Comunidad Autónoma y Situación Familiar",
   "description": "Calcula tu IRPF 2027 con la escala estatal y la autonómica. Asalariados: hijos, discapacidad, plan de pensiones y deducción del SMI.",
   "url": "https://calculadora-irpf.es/",
-  "feesAndCommissionsSpecification": "Datos AEAT 2027",
+  "feesAndCommissionsSpecification": "Gratuito",
   "provider": {
     "@type": "Organization",
     "name": "Calculadoras Financieras España",
@@ -49,8 +49,7 @@
 
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VG8GK7M31B"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());gtag('config','G-VG8GK7M31B',{anonymize_ip:true});</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});if(localStorage.getItem('ck')==='y')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-VG8GK7M31B');</script>
 
 <!-- Google AdSense -->
 <!-- ADSENSE PENDIENTE APROBACIÓN
@@ -368,7 +367,7 @@ html{background:#1b2838}
     <div class="card">
       <div class="card-title">⚙️ Datos fiscales</div>
       <div class="field"><label>Salario bruto anual <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Tu retribución bruta anual total antes de retenciones. Lo encuentras en la última nómina del año o en tu contrato.</span></span></label><div class="input-wrap"><input type="number" id="i-bruto" value="35000" min="0"><span class="unit">€</span></div></div>
-      <div class="field"><label>Comunidad Autónoma <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Donde tienes tu domicilio fiscal el 31 de diciembre. Puede suponer hasta 4 puntos de diferencia en el IRPF.</span></span></label><div class="input-wrap"><select id="i-ccaa">
+      <div class="field"><label>Comunidad Autónoma <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">La comunidad en la que resides habitualmente: como regla general, donde has pasado más días del año. La escala autonómica cambia el resultado.</span></span></label><div class="input-wrap"><select id="i-ccaa">
         <option value="mad">Madrid</option>
         <option value="and">Andalucía</option>
         <option value="cat">Cataluña</option>
@@ -387,12 +386,12 @@ html{background:#1b2838}
         <option value="ast">Asturias</option>
         <option value="cnt">Cantabria</option>
       </select></div></div>
-      <div class="field"><label>Situación personal <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Tu estado civil y situación familiar a 31 de diciembre. Reduce la base imponible del IRPF.</span></span></label><div class="input-wrap"><select id="i-situacion"><option value="soltero">Soltero/a sin hijos</option><option value="casado">Casado/a sin hijos</option><option value="hijo1">Con 1 hijo (mínimo al 50 %)</option><option value="hijo2">Con 2 hijos (mínimo al 50 %)</option><option value="hijo3">Con 3 hijos (mínimo al 50 %)</option><option value="mono">Familia monoparental (1 hijo)</option></select></div></div>
+      <div class="field"><label>Situación personal <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Tu situación familiar a 31 de diciembre. Los hijos suman mínimo por descendientes, que rebaja la cuota.</span></span></label><div class="input-wrap"><select id="i-situacion"><option value="soltero">Soltero/a sin hijos</option><option value="casado">Casado/a sin hijos</option><option value="hijo1">Con 1 hijo (mínimo al 50 %)</option><option value="hijo2">Con 2 hijos (mínimo al 50 %)</option><option value="hijo3">Con 3 hijos (mínimo al 50 %)</option><option value="mono">Familia monoparental (1 hijo)</option></select></div></div>
       <div class="field"><label>Aportación plan de pensiones</label><div class="input-wrap"><input type="number" id="i-pension-ap" value="0" min="0" max="1500"><span class="unit">€/año</span></div></div>
-      <div class="field"><label>Deducción hipoteca pre-2013</label><div class="input-wrap"><input type="number" id="i-hip-ded" value="0" min="0"><span class="unit">€/año</span></div></div>
+      <div class="field"><label>Deducción hipoteca pre-2013 (máx. 1.356 €)</label><div class="input-wrap"><input type="number" id="i-hip-ded" value="0" min="0" max="1356"><span class="unit">€/año</span></div></div>
       <div class="section-sub">Discapacidad</div>
       <div class="dis-section">
-        <div class="field"><label style="color:var(--blue)">Grado de discapacidad <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Con certificado oficial de discapacidad ≥33% tienes reducción extra del rendimiento del trabajo. A mayor grado, mayor reducción.</span></span></label><div class="input-wrap"><select id="i-dis"><option value="0">Sin discapacidad</option><option value="33">33% – 64% (reducción trabajo: +3.500 €)</option><option value="65">65% o superior (reducción trabajo: +7.750 €)</option></select></div></div>
+        <div class="field"><label style="color:var(--blue)">Grado de discapacidad <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Con un grado reconocido ≥33 % se suma un gasto deducible del trabajo (si eres trabajador en activo) y el mínimo por discapacidad.</span></span></label><div class="input-wrap"><select id="i-dis"><option value="0">Sin discapacidad</option><option value="33">33% – 64% (gasto deducible: +3.500 €)</option><option value="65">65% o superior (gasto deducible: +7.750 €)</option></select></div></div>
         <div class="toggle-row"><span>¿Necesitas ayuda de terceras personas?</span><label class="toggle"><input type="checkbox" id="i-dis-movilidad"><span class="toggle-slider"></span></label></div>
       </div>
       <button class="btn-calc" onclick="calcIRPF()">Calcular IRPF 2027</button>
@@ -478,19 +477,19 @@ html{background:#1b2838}
   <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px">
     <a href="blog/guia-calculadora-irpf-2025.html" style="display:block;background:var(--surface,#253545);border:1px solid var(--border,#3d5470);border-radius:12px;padding:20px;text-decoration:none;transition:border-color .2s,transform .2s;color:inherit" onmouseover="this.style.borderColor='var(--gold,#00e5a8)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border,#3d5470)';this.style.transform=''">
       <div style="font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--gold,#00e5a8);margin-bottom:8px">Guía</div>
-      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Guía completa para usar la calculadora IRPF 2025/2026</div>
+      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Cómo usar la calculadora de IRPF 2027</div>
       <div style="font-size:.82rem;color:var(--text-dim,#c8dce8)">Todo lo que necesitas saber para calcular tu IRPF correctamente</div>
       <div style="margin-top:12px;font-size:.8rem;color:var(--gold,#00e5a8);font-weight:600">Leer guía →</div>
     </a>
     <a href="blog/tramos-irpf-2025-tipos-limites.html" style="display:block;background:var(--surface,#253545);border:1px solid var(--border,#3d5470);border-radius:12px;padding:20px;text-decoration:none;transition:border-color .2s,transform .2s;color:inherit" onmouseover="this.style.borderColor='var(--gold,#00e5a8)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border,#3d5470)';this.style.transform=''">
       <div style="font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--gold,#00e5a8);margin-bottom:8px">Referencia</div>
-      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Tramos IRPF 2025: tipos, límites y ejemplos prácticos</div>
-      <div style="font-size:.82rem;color:var(--text-dim,#c8dce8)">Los porcentajes de retención aplicables según tu base imponible</div>
+      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Tramos del IRPF 2026 y 2027 con ejemplos</div>
+      <div style="font-size:.82rem;color:var(--text-dim,#c8dce8)">Escala estatal y autonómica: cuánto se paga en cada tramo</div>
       <div style="margin-top:12px;font-size:.8rem;color:var(--gold,#00e5a8);font-weight:600">Leer referencia →</div>
     </a>
     <a href="blog/calcular-retencion-irpf-nomina.html" style="display:block;background:var(--surface,#253545);border:1px solid var(--border,#3d5470);border-radius:12px;padding:20px;text-decoration:none;transition:border-color .2s,transform .2s;color:inherit" onmouseover="this.style.borderColor='var(--gold,#00e5a8)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border,#3d5470)';this.style.transform=''">
       <div style="font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--gold,#00e5a8);margin-bottom:8px">Guía práctica</div>
-      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Cómo calcular la retención de IRPF de tu nómina 2026</div>
+      <div style="font-weight:700;color:var(--text,#f0f6ff);margin-bottom:6px;line-height:1.3">Cómo calcular la retención de IRPF de tu nómina en 2027</div>
       <div style="font-size:.82rem;color:var(--text-dim,#c8dce8)">Fórmula paso a paso para verificar la retención en tu nómina</div>
       <div style="margin-top:12px;font-size:.8rem;color:var(--gold,#00e5a8);font-weight:600">Leer guía práctica →</div>
     </a>
@@ -538,8 +537,8 @@ gap:16px;flex-wrap:wrap;box-shadow:0 -4px 32px rgba(0,0,0,.6)">
 </div>
 <script>
 (function(){if(!localStorage.getItem('ck'))document.getElementById('cb').style.display='flex';})();
-function ckYes(){localStorage.setItem('ck','y');document.getElementById('cb').style.display='none';}
-function ckNo(){localStorage.setItem('ck','n');document.getElementById('cb').style.display='none';}
+function ckYes(){localStorage.setItem('ck','y');gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});document.getElementById('cb').style.display='none';}
+function ckNo(){localStorage.setItem('ck','n');gtag('consent','update',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});document.getElementById('cb').style.display='none';}
 </script>
 
 <!-- ── JavaScript compartido ─────────────── -->
@@ -649,7 +648,7 @@ function irpfTrabajo(o){
   else if(previo<=17673.52)red=7302-1.75*(previo-14852);
   else if(previo<19747.5)red=2364.34-1.14*(previo-17673.52);
   const rn=Math.max(0,previo-gastos-Math.max(0,red));
-  const plan=Math.max(0,Math.min(o.plan||0,1500,previo*0.3,rn));
+  const plan=Math.max(0,Math.min(o.plan||0,1500,(previo-gastos)*0.3,rn));
   const base=rn-plan;
   const minimo=m=>{
     let v=m.c;
@@ -756,7 +755,7 @@ function calcIRPF(){
     hijos:{hijo1:1,hijo2:2,hijo3:3,mono:1}[sit]||0,
     parteHijos:sit==='mono'?1:0.5,
     dis:+val('i-dis'),ayuda:document.getElementById('i-dis-movilidad').checked,
-    plan:Math.max(0,+val('i-pension-ap')),dedViv:Math.max(0,+val('i-hip-ded'))};
+    plan:Math.max(0,+val('i-pension-ap')),dedViv:Math.min(1356,Math.max(0,+val('i-hip-ded')))};
   const r=irpfTrabajo(o);
   const neto=bruto-r.cuota-r.ss;
   const tipoMedio=bruto>0?r.cuota/bruto*100:0;

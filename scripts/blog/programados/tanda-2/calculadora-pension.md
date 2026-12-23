@@ -179,7 +179,7 @@ Las dos causas voluntarias de la lista, las del trabajador, corresponden a los a
 Para los despidos colectivos y objetivos, y para la extinción a instancia del trabajador, hay que demostrar que se ha percibido la indemnización mediante transferencia bancaria o documento equivalente, o que se ha interpuesto demanda para reclamarla o impugnar la decisión.
 Un cobro en efectivo sin rastro documental puede complicar el expediente. Conserva la carta de despido, el certificado de empresa y el justificante del banco.
 ## Ejemplo de planificación
-Persona con 63 años, 36 cotizados y edad ordinaria de 67 si siguiera cotizando hasta cumplirla y no alcanzase 38 años y 6 meses. Tras un despido objetivo:
+Persona con 63 años y 34 cotizados, cuya edad ordinaria sería de 67 porque, aun siguiendo en activo, no llegaría a 38 años y 6 meses. Tras un despido objetivo:
 1. Se inscribe como demandante de empleo.
 2. Mantiene la inscripción al menos seis meses antes de solicitar.
 3. Acredita la indemnización recibida.

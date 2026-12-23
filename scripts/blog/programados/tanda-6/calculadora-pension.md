@@ -40,7 +40,7 @@ La pareja de hecho superviviente puede cobrar viudedad si acredita que la pareja
 | Convivencia ininterrumpida | 5 años | 2 años |
 | Registro o documento público | 2 años antes | 2 años antes |
 | Prueba de convivencia | Empadronamiento | Empadronamiento |
-La redacción vigente, modificada en octubre de 2026, conviene revisarla en el texto consolidado antes de solicitar.
+El Real Decreto-ley 31/2026, convalidado por el Congreso, mantiene estos plazos y abre una vía excepcional para fallecimientos anteriores a su entrada en vigor, el 21 de octubre de 2026: si no se pudo causar viudedad y se acredita que había pareja de hecho en los términos del artículo 221, puede solicitarse dentro de los doce meses siguientes a esa fecha, con efectos desde el mes posterior a la solicitud.
 **Quién puede constituirla.** Personas sin impedimento para casarse, sin vínculo matrimonial con otra persona ni pareja de hecho vigente, con una relación de afectividad análoga a la conyugal.
 ## Ejemplos
 - Pareja sin hijos que convive 7 años y se registró hace 1: no cumple el plazo de registro. Puede acceder a la prestación temporal si reúne el resto de requisitos.
@@ -330,7 +330,7 @@ Cuando concurren orfandad y pensiones en favor de familiares, tienen prioridad l
 2. Padre y madre.
 3. Abuelos.
 4. Hijos y hermanos de pensionistas mayores de 45 que cumplan los requisitos.
-**Relación con la violencia contra la mujer.** Cuando la causa del fallecimiento es violencia contra la mujer hay mínimos y reglas propias para las orfandades, que pueden sumar hasta el 118 % de la base reguladora en los supuestos previstos.
+**Relación con la violencia contra la mujer.** Cuando la causa del fallecimiento es violencia contra la mujer hay reglas propias para las orfandades: su importe mínimo es el doble del salario mínimo interprofesional mensual, como cuantía conjunta si hay varios beneficiarios.
 **Comprobaciones.** Revisa en la resolución la base reguladora, el porcentaje de cada beneficiario y la reducción aplicada. Cuando un hijo deja de tener derecho, consulta cómo se recalculan las cantidades de los demás.
 ## Cómo repartir mentalmente la base
 Antes de que llegue la resolución, puede hacerse una estimación rápida: calcula la base reguladora, aplica los porcentajes aproximados y comprueba si la suma pasa del 100 %. Si no pasa, no hay recorte. Con un solo hijo o dos, lo habitual en el ejemplo es quedar por debajo.

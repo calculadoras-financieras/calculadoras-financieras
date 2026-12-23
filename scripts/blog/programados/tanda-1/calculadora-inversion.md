@@ -176,6 +176,8 @@ b: Fiscalidad del ahorro
 r: tributacion-plusvalias-bolsa-2026, tributacion-dividendos-irpf-2026, rentabilidad-real-y-nominal
 Intereses, dividendos y ganancias por vender inversiones tributan en la base del ahorro con una escala **progresiva por tramos**. Superar un límite no encarece todo lo anterior: cada porcentaje se aplica solo a la parte que cae en su escalón.
 ## La escala vigente
+Es la escala aplicable según la normativa en diciembre de 2026; puede cambiar si se modifica la ley.
+
 | Parte de la base del ahorro | Tipo |
 |---|---|
 | Hasta 6.000 € | 19 % |

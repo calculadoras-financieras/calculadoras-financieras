@@ -440,5 +440,5 @@ Guarda juntos la factura, el contrato de financiación y la garantía: si hay un
 ? ¿Los fraccionamientos aparecen en mi historial?
 = Depende del prestamista y del importe. Aunque no aparezcan, sí afectan a tu capacidad de pago.
 ? ¿Cancelar antes tiene coste?
-= Con un importe total anticipado inferior a 500 €, el nuevo decreto no permite compensación en los contratos que regula.
+= En los contratos que regula el nuevo decreto, no cabe compensación si cancelas todo el crédito y el importe anticipado es inferior a 500 €.
 f: bde

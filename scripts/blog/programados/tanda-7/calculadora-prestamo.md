@@ -219,7 +219,7 @@ En la primera celda escribe 4.900 en positivo, el dinero que entra. Debajo, trei
 ## Pagos con fechas irregulares
 Si la primera cuota tarda 45 días o hay un pago final distinto, usa la función que admite fechas, porque el resultado cambia ligeramente.
 ## Comisión financiada
-Cuando la comisión se suma al capital, el préstamo es de 5.100 € pero tú recibes 5.000 €. La cuota sube a unos 159,81 € y la TAE vuelve a ser mayor que el tipo efectivo sin gastos.
+Cuando la comisión se suma al capital, el préstamo es de 5.100 € pero tú recibes 5.000 €. La cuota sube a unos 159,82 € y la TAE vuelve a ser mayor que el tipo efectivo sin gastos.
 ## Cuando no coincide con la oficial
 Pequeñas diferencias pueden deberse a redondeos o fechas. Si la distancia es de varios puntos, pide que te detallen qué costes han incluido y cuáles no, y qué supuestos usan para calcularla.
 Con la hoja montada puedes probar qué pasa si negocias quitar la comisión.
@@ -443,7 +443,7 @@ Pregunta si hay comisión de apertura. Una del 2 % son 160 €; si se descuenta,
 ## ¿Para qué son los 8.000 €?
 Si es para una compra concreta, comprueba si hay ahorro suficiente para una parte. Con 2.000 € de entrada financias 6.000 € y, al 7 % a 48 meses, la cuota baja a 143,68 €.
 ## Antes de firmar
-Pide la TAE, el total adeudado y la información sobre reembolso anticipado. Si tu contrato es posterior al 25 de enero de 2027 y amortizas en total menos de 500 €, no hay compensación; para cantidades mayores, aplican los topes del 1 % o 0,5 %.
+Pide la TAE, el total adeudado y la información sobre reembolso anticipado. Si tu contrato es posterior al 25 de enero de 2027 y cancelas todo el préstamo anticipando menos de 500 €, no hay compensación; para cantidades mayores, aplican los topes del 1 % o 0,5 %.
 Ajusta la simulación a tus datos con la calculadora antes de solicitar ofertas.
 ## Presupuesto de ejemplo
 | Partida mensual | Importe |

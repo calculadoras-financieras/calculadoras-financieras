@@ -164,9 +164,9 @@ Las aportaciones pequeñas y constantes tienen un efecto grande porque reducen c
 ## Comparación
 | Extra mensual | Duración aproximada | Intereses totales |
 | 0 € | 25 años | 63.395 € |
-| 50 € | 22,7 años | 56.800 € |
-| 100 € | 20,8 años | 51.600 € |
-| 200 € | 17,8 años | 43.500 € |
+| 50 € | 22,7 años | 56.600 € |
+| 100 € | 20,8 años | 51.100 € |
+| 200 € | 17,8 años | 42.900 € |
 Las cifras son aproximadas y suponen tipo constante y sin comisiones.
 ## Por qué funciona
 Cada euro amortizado deja de generar intereses durante todos los meses que quedaban. Los primeros años es cuando más pesa. Además, mantienes la libertad de suspender las aportaciones si tus finanzas cambian.

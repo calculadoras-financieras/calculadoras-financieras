@@ -222,6 +222,7 @@ d: Si alquilas una vivienda hipotecada, los intereses son gasto deducible en el 
 b: Alquiler
 r: deducir-hipoteca-anterior-2013-renta, cuadro-amortizacion-hipoteca-como-leerlo, gastos-escritura-compraventa-quien-paga
 Al alquilar, **puedes deducir de los ingresos los intereses del préstamo usado para comprar o mejorar la vivienda, pero no el capital que devuelves**. Por eso conviene mirar el cuadro de amortización y separar ambas partes.
+El Real Decreto-ley 29/2026 ha cambiado la reducción en el IRPF del alquiler de vivienda para contratos firmados desde diciembre de 2026 y, desde 2027, la imputación de rentas de los inmuebles no alquilados. Es una norma reciente que puede modificarse: comprueba la versión vigente antes de echar cuentas.
 ## Gastos que suelen admitirse
 - Intereses y demás gastos de financiación.
 - Reparaciones y conservación.
@@ -260,6 +261,7 @@ d: Antes de hipotecarte para alquilar, calcula ingresos, gastos, periodos vacío
 b: Inversión
 r: intereses-hipoteca-deducir-alquiler, hipoteca-segunda-vivienda, ratio-prestamo-valor-ltv
 La pregunta clave no es si el alquiler cubre la cuota, sino **cuánto queda después de gastos, meses sin inquilino e impuestos**. Un piso que parece pagarse solo puede exigirte dinero cada mes.
+El Real Decreto-ley 29/2026 ha cambiado la reducción en el IRPF del alquiler de vivienda para contratos firmados desde diciembre de 2026 y, desde 2027, la imputación de rentas de los inmuebles no alquilados. Es una norma reciente que puede modificarse: comprueba la versión vigente antes de echar cuentas.
 ## La financiación
 Para una vivienda que no sea habitual, las entidades suelen financiar un porcentaje menor y aplicar condiciones más exigentes, según su política. Cuenta con una entrada amplia más impuestos y gastos.
 ## Ejemplo de flujo de caja

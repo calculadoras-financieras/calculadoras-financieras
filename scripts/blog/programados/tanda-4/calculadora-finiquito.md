@@ -69,7 +69,7 @@ Una baja médica o un permiso por nacimiento en el momento del cese alteran el m
 ## Justificante siempre
 Presentes en sede electrónica o en oficina, guarda el resguardo con fecha y hora. Es la prueba de que llegaste a tiempo si después hay un problema con los datos o con la documentación pendiente, y sirve para reclamar si la resolución fija un inicio distinto.
 ? ¿Los 15 días son naturales o hábiles?
-= Comprueba el cómputo en la sede del SEPE antes de apurar. Lo prudente es presentar la solicitud durante la primera semana.
+= El SEPE los cuenta como días hábiles. Aun así, lo prudente es presentar la solicitud durante la primera semana.
 ? ¿Si llego tarde pierdo todo el paro?
 = No, siempre que cumplas los requisitos. Se reduce la duración en los días de retraso. Por eso conviene presentarla cuanto antes aunque el plazo ya haya vencido.
 f: lgss, sepe

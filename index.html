@@ -154,9 +154,9 @@ footer{position:relative;z-index:1;text-align:center;padding:36px 20px;border-to
  "description":"Suite completa de calculadoras financieras para España 2027: hipoteca, IRPF, finiquito, pensión, inversión, salario neto.",
  "inLanguage":"es"}
 </script>
-<!-- Google Analytics 4 — sustituir G-VG8GK7M31B -->
+<!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VG8GK7M31B"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-VG8GK7M31B');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});if(localStorage.getItem('ck')==='y')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-VG8GK7M31B');</script>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4048225183995754" crossorigin="anonymous"></script>
 
@@ -217,7 +217,7 @@ html{background:#1b2838}
     <div class="card">
       <div class="card-title">⚙️ Tu hipoteca</div>
       <div class="field"><label>Precio del inmueble <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Precio total de compra. Incluye parking y trastero si van en la misma escritura.</span></span></label><div class="input-wrap"><input type="number" id="h-precio" value="250000" min="10000" oninput="updateEntrada()"><span class="unit">€</span></div></div>
-      <div class="field"><label>Entrada aportada <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Porcentaje que pagas tú. Los bancos financian máx. el 80% del valor de tasación. Lo habitual es aportar 20% + gastos (ITP, notaría).</span></span></label><div class="range-val" id="h-entrada-val">20% — 50.000 €</div><input type="range" id="h-entrada-pct" min="5" max="60" value="20" oninput="updateEntrada()"></div>
+      <div class="field"><label>Entrada aportada <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Porcentaje del precio que pagas tú. Es habitual que los bancos financien como máximo el 80 % en vivienda habitual, así que conviene contar con el resto más los gastos e impuestos.</span></span></label><div class="range-val" id="h-entrada-val">20% — 50.000 €</div><input type="range" id="h-entrada-pct" min="5" max="60" value="20" oninput="updateEntrada()"></div>
       <div class="field"><label>Plazo <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Meses para devolver el préstamo. A más plazo, cuota mensual más baja pero mucho más intereses en total.</span></span></label><div class="range-val" id="h-years-val">30 años</div><input type="range" id="h-years" min="5" max="40" value="30" oninput="document.getElementById('h-years-val').textContent=this.value+' años'"></div>
 
       <div class="section-sub">Tipo de interés
@@ -226,11 +226,11 @@ html{background:#1b2838}
       <div class="field"><label>TIN anual <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Tipo de Interés Nominal. El % aplicado sobre la deuda cada año. Compara hipotecas siempre por TAE, no por TIN.</span></span></label><div class="range-val" id="h-tae-val">3.20%</div><input type="range" id="h-tae" min="1" max="8" step="0.05" value="3.20" oninput="document.getElementById('h-tae-val').textContent=parseFloat(this.value).toFixed(2)+'%'"></div>
       <div class="field"><label>Comisión de apertura <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Porcentaje del importe que cobra el banco al conceder el préstamo. Añade coste real aunque parezca pequeño.</span></span></label><div class="range-val" id="h-com-val">0%</div><input type="range" id="h-com" min="0" max="2" step="0.1" value="0" oninput="document.getElementById('h-com-val').textContent=parseFloat(this.value).toFixed(1)+'%'"></div>
       <div class="field"><label>Tipo de hipoteca <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Fija: cuota constante toda la vida. Variable: cuota cambia con Euríbor + diferencial. Mixta: primeros años fija, el resto variable.</span></span></label><div class="input-wrap"><select id="h-tipo"><option value="fijo">Fija</option><option value="variable">Variable (Euríbor + diferencial)</option><option value="mixto">Mixta (primeros años fija)</option></select></div></div>
-      <div class="field"><label>Gastos compraventa estimados <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">ITP o AJD (6-10% según CCAA) + notaría (~0,5%) + registro (~0,3%) + gestoría (~0,3%). En total suele ser un 10-13% del precio.</span></span></label><div class="range-val" id="h-gastos-val">10%</div><input type="range" id="h-gastos-pct" min="5" max="20" value="10" oninput="document.getElementById('h-gastos-val').textContent=this.value+'%'"></div>
+      <div class="field"><label>Gastos compraventa estimados <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Vivienda usada: ITP, que depende de la comunidad. Vivienda nueva: IVA del 10 % más AJD. A eso se suman notaría, registro y gestoría de la compraventa. Ajusta el porcentaje a tu caso.</span></span></label><div class="range-val" id="h-gastos-val">10%</div><input type="range" id="h-gastos-pct" min="5" max="20" value="10" oninput="document.getElementById('h-gastos-val').textContent=this.value+'%'"></div>
 
       <div class="section-sub">Discapacidad (deducciones especiales)</div>
       <div class="dis-section">
-        <div class="field"><label style="color:var(--blue)">Grado de discapacidad <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Las personas con discapacidad reconocida tienen acceso a financiación ICO específica, tipos más bajos y algunas deducciones fiscales adicionales.</span></span></label><div class="input-wrap"><select id="h-dis"><option value="0">Sin discapacidad</option><option value="33">33% – 64%</option><option value="65">65% o superior</option></select></div></div>
+        <div class="field"><label style="color:var(--blue)">Grado de discapacidad <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Algunas comunidades y ayuntamientos prevén tipos reducidos, deducciones o bonificaciones. Consulta la normativa que te corresponda: no se aplican en este cálculo.</span></span></label><div class="input-wrap"><select id="h-dis"><option value="0">Sin discapacidad</option><option value="33">33% – 64%</option><option value="65">65% o superior</option></select></div></div>
         <div class="info-box" id="h-dis-info" style="display:none"></div>
       </div>
       <button class="btn-calc" onclick="calcHipoteca()">Calcular hipoteca</button>
@@ -256,7 +256,7 @@ html{background:#1b2838}
     <div class="card">
       <div class="card-title">⚙️ Datos fiscales</div>
       <div class="field"><label>Salario bruto anual <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Tu retribución bruta anual total antes de retenciones. Lo encuentras en la última nómina del año o en tu contrato.</span></span></label><div class="input-wrap"><input type="number" id="i-bruto" value="35000" min="0"><span class="unit">€</span></div></div>
-      <div class="field"><label>Comunidad Autónoma <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Donde tienes tu domicilio fiscal el 31 de diciembre. Puede suponer hasta 4 puntos de diferencia en el IRPF.</span></span></label><div class="input-wrap"><select id="i-ccaa">
+      <div class="field"><label>Comunidad Autónoma <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">La comunidad donde has residido más días del año. Cambia la parte autonómica del IRPF.</span></span></label><div class="input-wrap"><select id="i-ccaa">
         <option value="mad">Madrid</option>
         <option value="and">Andalucía</option>
         <option value="cat">Cataluña</option>
@@ -390,9 +390,9 @@ html{background:#1b2838}
       <div class="card-title">⚙️ Parámetros</div>
       <div class="field"><label>Capital inicial <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">El dinero que invertirás en el momento 0. Si empiezas desde cero puedes poner 0 y usar solo aportaciones mensuales.</span></span></label><div class="input-wrap"><input type="number" id="inv-inicial" value="10000" min="0"><span class="unit">€</span></div></div>
       <div class="field"><label>Aportación mensual <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Dinero adicional que aportarás cada mes. La regularidad es más importante que el importe inicial gracias al interés compuesto.</span></span></label><div class="input-wrap"><input type="number" id="inv-mensual" value="300" min="0"><span class="unit">€</span></div></div>
-      <div class="field"><label>Rentabilidad anual esperada <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Rentabilidad anual media esperada. Renta variable histórica: 7-10%. Renta fija: 3-5%. Depósito: 2-4%. Fondos mixtos: 4-6%.</span></span></label><div class="range-val" id="inv-rent-val">7.0%</div><input type="range" id="inv-rent" min="1" max="15" step="0.5" value="7" oninput="document.getElementById('inv-rent-val').textContent=parseFloat(this.value).toFixed(1)+'%'"></div>
+      <div class="field"><label>Rentabilidad anual esperada <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Es un supuesto que eliges tú, no una previsión. Las rentabilidades pasadas no garantizan las futuras y puede haber pérdidas.</span></span></label><div class="range-val" id="inv-rent-val">7.0%</div><input type="range" id="inv-rent" min="1" max="15" step="0.5" value="7" oninput="document.getElementById('inv-rent-val').textContent=parseFloat(this.value).toFixed(1)+'%'"></div>
       <div class="field"><label>Horizonte temporal <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Años que mantendrás la inversión sin retirar. El interés compuesto necesita tiempo: a 20+ años el efecto es exponencial.</span></span></label><div class="range-val" id="inv-years-val">20 años</div><input type="range" id="inv-years" min="1" max="50" value="20" oninput="document.getElementById('inv-years-val').textContent=this.value+' años'"></div>
-      <div class="field"><label>Inflación anual estimada <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">La inflación reduce el poder adquisitivo. En España la media histórica es 2-3%. Úsala para ver la rentabilidad real neta.</span></span></label><div class="range-val" id="inv-inf-val">2.5%</div><input type="range" id="inv-inf" min="0" max="6" step="0.5" value="2.5" oninput="document.getElementById('inv-inf-val').textContent=parseFloat(this.value).toFixed(1)+'%'"></div>
+      <div class="field"><label>Inflación anual estimada <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">La inflación reduce el poder adquisitivo. Es un supuesto para expresar el resultado en euros de hoy.</span></span></label><div class="range-val" id="inv-inf-val">2.5%</div><input type="range" id="inv-inf" min="0" max="6" step="0.5" value="2.5" oninput="document.getElementById('inv-inf-val').textContent=parseFloat(this.value).toFixed(1)+'%'"></div>
       <div class="info-box">Impuestos: se aplica la escala del ahorro del IRPF sobre toda la ganancia vendida de golpe: 19 % hasta 6.000 €, 21 % hasta 50.000 €, 23 % hasta 200.000 €, 27 % hasta 300.000 € y 30 % por encima.</div>
       <button class="btn-calc" onclick="calcInversion()">Calcular inversión</button>
     </div>
@@ -420,7 +420,7 @@ html{background:#1b2838}
       <div class="field"><label>Objetivo de ahorro <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">La cantidad que quieres tener ahorrada. Para una entrada de piso, calcula el 30% del precio del inmueble (20% entrada + 10% gastos).</span></span></label><div class="input-wrap"><input type="number" id="a-objetivo" value="50000" min="100"><span class="unit">€</span></div></div>
       <div class="field"><label>Ahorro actual disponible <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Lo que ya tienes ahorrado hoy como punto de partida. Si empiezas desde cero, pon 0.</span></span></label><div class="input-wrap"><input type="number" id="a-actual" value="5000" min="0"><span class="unit">€</span></div></div>
       <div class="field"><label>¿Cuánto puedes ahorrar al mes? <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Tu capacidad de ahorro mensual real. Constancia es clave: mejor 200€/mes siempre que 1.000€/mes solo a veces.</span></span></label><div class="input-wrap"><input type="number" id="a-mensual" value="400" min="1"><span class="unit">€/mes</span></div></div>
-      <div class="field"><label>Rentabilidad del ahorro <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Rentabilidad anual de tu ahorro. Cuenta de ahorro: 2-3%. Fondo monetario: 3-4%. Inversión conservadora: 4-6%.</span></span></label><div class="range-val" id="a-rent-val">1.0%</div><input type="range" id="a-rent" min="0" max="6" step="0.5" value="1" oninput="document.getElementById('a-rent-val').textContent=parseFloat(this.value).toFixed(1)+'%'"></div>
+      <div class="field"><label>Rentabilidad del ahorro <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Supuesto anual que eliges tú. Usa el tipo que de verdad te ofrezcan y ten en cuenta impuestos y riesgo; invertir puede dar pérdidas.</span></span></label><div class="range-val" id="a-rent-val">1.0%</div><input type="range" id="a-rent" min="0" max="6" step="0.5" value="1" oninput="document.getElementById('a-rent-val').textContent=parseFloat(this.value).toFixed(1)+'%'"></div>
       <button class="btn-calc" onclick="calcAhorro()">Calcular</button>
     </div>
     <div>
@@ -447,7 +447,7 @@ html{background:#1b2838}
         <strong>TIN vs TAE</strong><br>
         El <strong>TIN</strong> (Tipo de Interés Nominal) es el porcentaje puro de interés anual sobre el capital.<br>
         El <strong>TAE</strong> (Tasa Anual Equivalente) incluye TIN + comisiones + otros gastos. Siempre <strong>compara por TAE</strong>.<br>
-        ¿Dónde encontrarlos? En la <em>oferta vinculante</em> que el banco está obligado a darte. Exígela antes de firmar.
+        ¿Dónde encontrarlos? En la <em>información precontractual</em> que la entidad debe entregarte antes de firmar.
       </div>
 
       <div class="field"><label>Importe solicitado <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">La cantidad que pedirás prestada. El coste de los intereses aumenta significativamente con el importe.</span></span></label><div class="input-wrap"><input type="number" id="pr-importe" value="15000" min="500"><span class="unit">€</span></div></div>
@@ -479,7 +479,7 @@ html{background:#1b2838}
       <div class="card-title">⚙️ Tu contrato</div>
       <div class="field"><label>Salario bruto anual <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Tu retribución bruta anual total antes de retenciones. Lo encuentras en la última nómina del año o en tu contrato.</span></span></label><div class="input-wrap"><input type="number" id="s-bruto" value="30000" min="0"><span class="unit">€</span></div></div>
       <div class="field"><label>Número de pagas <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Total de pagas al año. Lo habitual son 14 (12 ordinarias + 2 extras). Algunos convenios tienen 12 pero con el salario extra prorrateado.</span></span></label><div class="input-wrap"><select id="s-pagas"><option value="12">12 pagas</option><option value="14" selected>14 pagas</option></select></div></div>
-      <div class="field"><label>Comunidad Autónoma <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">Donde tienes tu domicilio fiscal el 31 de diciembre. Puede suponer hasta 4 puntos de diferencia en el IRPF.</span></span></label><div class="input-wrap"><select id="s-ccaa">
+      <div class="field"><label>Comunidad Autónoma <span class="tooltip-wrap"><span class="tooltip-icon">ⓘ</span><span class="tooltip-text">La comunidad donde has residido más días del año. Cambia la parte autonómica del IRPF.</span></span></label><div class="input-wrap"><select id="s-ccaa">
         <option value="mad">Madrid</option>
         <option value="and">Andalucía</option>
         <option value="cat">Cataluña</option>
@@ -524,7 +524,7 @@ html{background:#1b2838}
   <h2 style="font-size:1.3rem;font-weight:700;color:var(--text);margin:40px 0 8px;display:flex;align-items:center;gap:10px">
     <span style="color:var(--gold)">📚</span> Guías y artículos financieros
   </h2>
-  <p style="font-size:.85rem;color:var(--text-dim);margin-bottom:24px">Los más leídos de cada calculadora especializada</p>
+  <p style="font-size:.85rem;color:var(--text-dim);margin-bottom:24px">Una selección de cada calculadora especializada</p>
 
   <!-- Hipoteca -->
   <div style="margin-bottom:28px">
@@ -535,7 +535,7 @@ html{background:#1b2838}
         <div style="font-size:.78rem;color:var(--gold);font-weight:600;margin-top:8px">Leer guía →</div>
       </a>
       <a href="https://simular-hipoteca.es/blog/hipoteca-fija-vs-variable.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;color:inherit;transition:border-color .2s" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='var(--border)'">
-        <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Hipoteca fija vs variable: qué te conviene según tu perfil</div>
+        <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Hipoteca fija vs variable: qué te conviene según tu perfil en 2026</div>
         <div style="font-size:.78rem;color:var(--gold);font-weight:600;margin-top:8px">Leer comparativa →</div>
       </a>
     </div>
@@ -546,11 +546,11 @@ html{background:#1b2838}
     <div style="font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);margin-bottom:10px;display:flex;align-items:center;gap:8px"><span style="color:var(--gold)">📋</span> IRPF</div>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px">
       <a href="https://calculadora-irpf.es/blog/guia-calculadora-irpf-2025.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;color:inherit;transition:border-color .2s" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='var(--border)'">
-        <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Guía completa para usar la calculadora IRPF 2025/2026</div>
+        <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Cómo usar la calculadora de IRPF 2027</div>
         <div style="font-size:.78rem;color:var(--gold);font-weight:600;margin-top:8px">Leer guía →</div>
       </a>
       <a href="https://calculadora-irpf.es/blog/tramos-irpf-2025-tipos-limites.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;color:inherit;transition:border-color .2s" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='var(--border)'">
-        <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Tramos IRPF 2025: tipos, límites y ejemplos prácticos</div>
+        <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Tramos del IRPF 2026 y 2027 con ejemplo</div>
         <div style="font-size:.78rem;color:var(--gold);font-weight:600;margin-top:8px">Leer referencia →</div>
       </a>
     </div>
@@ -560,32 +560,32 @@ html{background:#1b2838}
   <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:28px">
     <a href="https://calculadora-salario.com/blog/como-calcular-salario-neto-espana-2026.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;color:inherit;transition:border-color .2s" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='var(--border)'">
       <div style="font-size:.7rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--text-muted);margin-bottom:6px">💰 Salario</div>
-      <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Cómo calcular tu salario neto en España en 2026</div>
+      <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Cómo calcular tu salario neto en España en 2027</div>
       <div style="font-size:.78rem;color:var(--gold);font-weight:600;margin-top:8px">Leer guía →</div>
     </a>
     <a href="https://calculadora-finiquito.es/blog/como-calcular-finiquito-espana.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;color:inherit;transition:border-color .2s" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='var(--border)'">
       <div style="font-size:.7rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--text-muted);margin-bottom:6px">📄 Finiquito</div>
-      <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Cómo calcular tu finiquito paso a paso en España (Guía 2026)</div>
+      <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Cómo calcular tu finiquito paso a paso (Guía 2027)</div>
       <div style="font-size:.78rem;color:var(--gold);font-weight:600;margin-top:8px">Leer guía →</div>
     </a>
     <a href="https://calculadora-pension.es/blog/como-calcular-pension-jubilacion-espana.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;color:inherit;transition:border-color .2s" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='var(--border)'">
       <div style="font-size:.7rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--text-muted);margin-bottom:6px">👴 Pensión</div>
-      <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Cómo calcular tu pensión de jubilación en España (Guía 2026)</div>
+      <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Cómo calcular tu pensión de jubilación en 2027</div>
       <div style="font-size:.78rem;color:var(--gold);font-weight:600;margin-top:8px">Leer guía →</div>
     </a>
     <a href="https://calculadora-inversion.es/blog/interes-compuesto-dinero-crece.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;color:inherit;transition:border-color .2s" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='var(--border)'">
       <div style="font-size:.7rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--text-muted);margin-bottom:6px">📈 Inversión</div>
-      <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Interés compuesto: cómo hacer que tu dinero crezca solo en 2026</div>
+      <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Interés compuesto: cómo hace crecer tu dinero</div>
       <div style="font-size:.78rem;color:var(--gold);font-weight:600;margin-top:8px">Leer guía →</div>
     </a>
     <a href="https://calculadora-ahorro.es/blog/regla-ahorro-50-30-20.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;color:inherit;transition:border-color .2s" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='var(--border)'">
       <div style="font-size:.7rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--text-muted);margin-bottom:6px">🏦 Ahorro</div>
-      <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">La regla 50/30/20: cómo organizar tu sueldo para ahorrar en 2026</div>
+      <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">La regla 50/30/20 explicada en un minuto</div>
       <div style="font-size:.78rem;color:var(--gold);font-weight:600;margin-top:8px">Leer estrategia →</div>
     </a>
     <a href="https://calculadora-prestamo.es/blog/calcular-cuota-prestamo-personal.html" style="display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;color:inherit;transition:border-color .2s" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='var(--border)'">
       <div style="font-size:.7rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--text-muted);margin-bottom:6px">💳 Préstamo</div>
-      <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Cómo calcular la cuota de un préstamo personal en 2026</div>
+      <div style="font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:4px;line-height:1.3">Cómo calcular la cuota de un préstamo personal</div>
       <div style="font-size:.78rem;color:var(--gold);font-weight:600;margin-top:8px">Leer guía →</div>
     </a>
   </div>
@@ -707,7 +707,7 @@ function irpfTrabajo(o){
   else if(previo<=17673.52)red=7302-1.75*(previo-14852);
   else if(previo<19747.5)red=2364.34-1.14*(previo-17673.52);
   const rn=Math.max(0,previo-gastos-Math.max(0,red));
-  const plan=Math.max(0,Math.min(o.plan||0,1500,previo*0.3,rn));
+  const plan=Math.max(0,Math.min(o.plan||0,1500,(previo-gastos)*0.3,rn));
   const base=rn-plan;
   const minimo=m=>{
     let v=m.c;
@@ -738,10 +738,10 @@ document.getElementById('h-dis')?.addEventListener('change',function(){
   const info=document.getElementById('h-dis-info');
   if(this.value==='33'){
     info.style.display='block';
-    info.innerHTML='<strong style="color:var(--blue)">Discapacidad 33–64%:</strong> Posible deducción autonómica en la cuota íntegra (varía por CCAA). En algunas comunidades, bonificación del ITP en la compra hasta el 4%. Consulta a un gestor.';
+    info.innerHTML='<strong style="color:var(--blue)">Discapacidad 33–64 %:</strong> puede haber tipos reducidos de ITP o deducciones autonómicas. Los requisitos y porcentajes cambian según la comunidad y no se incluyen en este cálculo.';
   }else if(this.value==='65'){
     info.style.display='block';
-    info.innerHTML='<strong style="color:var(--blue)">Discapacidad ≥65%:</strong> En muchas CCAA, tipo reducido de ITP (4% en Madrid, 4% en Andalucía…). Posible exención parcial del IBI municipal. Condiciones especiales en financiación pública (ICO). La hipoteca inversa también tiene ventajas.';
+    info.innerHTML='<strong style="color:var(--blue)">Discapacidad ≥65 %:</strong> puede haber tipos reducidos de ITP, deducciones autonómicas o bonificaciones municipales. Compruébalo en tu comunidad y ayuntamiento: no se incluyen en este cálculo.';
   }else{
     info.style.display='none';
   }
@@ -793,7 +793,7 @@ function calcHipoteca(){
   const pctInt=Math.round(totalIntereses/totalPagado*100);
   const cuota2=cuota*1.2, n2=Math.log(cuota2/(cuota2-capital*r))/Math.log(1+r);
   const ahorro20=totalIntereses-(cuota2*n2-capital), anosMenos=(n-n2)/12;
-  document.getElementById('h-insight').innerHTML=`<strong>Lo que debes saber:</strong> Pagarás <strong>${fmtE(totalIntereses,0)}</strong> solo en intereses (${pctInt}% del total pagado). Si aumentaras la cuota a <strong>${fmtE(cuota*1.2,0)}/mes</strong> (+20%), ahorrarías ~<strong>${fmtE(ahorro20,0)}</strong> y terminarías <strong>${fmt(anosMenos,1)} años antes</strong>. Tu esfuerzo inicial (entrada + gastos + comisión) es <strong>${fmtE(entrada+gastos+comision,0)}</strong>, que necesitas tener ahorrado ANTES de pedir la hipoteca.`;
+  document.getElementById('h-insight').innerHTML=(document.getElementById('h-tipo').value!=='fijo'?'<em>Cálculo con el TIN indicado durante todo el plazo: en una hipoteca variable o mixta la cuota cambiará en cada revisión.</em><br>':'')+`<strong>Lo que debes saber:</strong> Pagarás <strong>${fmtE(totalIntereses,0)}</strong> solo en intereses (${pctInt}% del total pagado). Si aumentaras la cuota a <strong>${fmtE(cuota*1.2,0)}/mes</strong> (+20%), ahorrarías ~<strong>${fmtE(ahorro20,0)}</strong> y terminarías <strong>${fmt(anosMenos,1)} años antes</strong>. Tu esfuerzo inicial (entrada + gastos + comisión) es <strong>${fmtE(entrada+gastos+comision,0)}</strong>, que necesitas tener ahorrado ANTES de pedir la hipoteca.`;
 
   document.getElementById('h-amort-wrap').innerHTML=`<div class="bar-chart">${chartBars}</div><div style="display:flex;gap:14px;font-size:10px;color:var(--text-muted);margin-top:5px"><span><span style="color:var(--green)">■</span> Amortización</span><span><span style="color:var(--red)">■</span> Intereses</span></div><div class="table-wrap" style="margin-top:12px;max-height:220px;overflow-y:auto"><table><thead><tr><th>Año</th><th>Amortizado</th><th>Intereses</th><th>Saldo pendiente</th><th>%capital</th></tr></thead><tbody>${rows}</tbody></table></div>`;
   showResults('h-results');
@@ -935,6 +935,11 @@ function calcFiniquito(){
     const sal=+row.querySelector('.sh-salario').value;
     if(desde&&sal>0)entries.push({desde,sal});
   });
+  if(document.getElementById('f-causa').value==='erte'){
+    document.getElementById('f-result-grid').innerHTML='';
+    document.getElementById('f-insight').innerHTML='<strong>ERTE:</strong> el contrato se suspende o se reduce la jornada, pero no se extingue, así que no hay finiquito ni indemnización. Las vacaciones y pagas extra se liquidan según su devengo y tu convenio.';
+    showResults('f-results');return;
+  }
   if(entries.length===0){alert('Introduce al menos un período salarial.');return;}
   entries.sort((a,b)=>a.desde-b.desde);
   const hoy=new Date();
@@ -1052,7 +1057,7 @@ function calcInversion(){
   ]);
 
   const mult=capitalNeto/aportado;
-  document.getElementById('inv-insight').innerHTML=`Tu dinero se multiplica <strong>×${fmt(mult,1)}</strong>. Aportas <strong>${fmtE(aportado,0)}</strong> y obtienes <strong>${fmtE(capitalNeto,0)}</strong>. En términos reales (ajustado por inflación): <strong>${fmtE(capitalReal,0)}</strong>. Con la regla del 4% podrías retirar <strong>${fmtE(renta4,0)}/mes</strong> de forma indefinida sin agotar el capital. ⚡ El factor más determinante es el <strong>tiempo</strong>, no la rentabilidad.`;
+  document.getElementById('inv-insight').innerHTML=`Tu dinero se multiplica <strong>×${fmt(mult,1)}</strong>. Aportas <strong>${fmtE(aportado,0)}</strong> y obtienes <strong>${fmtE(capitalNeto,0)}</strong>. En términos reales (ajustado por inflación): <strong>${fmtE(capitalReal,0)}</strong>. La regla orientativa del 4 % equivale a retirar <strong>${fmtE(renta4,0)}/mes</strong>; no garantiza que el capital no se agote. Es una simulación con rentabilidad constante.`;
   showResults('inv-results');
 }
 
@@ -1200,7 +1205,7 @@ background:#162336;border-top:2px solid #2a3f5f;padding:18px 24px;align-items:ce
 gap:16px;flex-wrap:wrap;box-shadow:0 -4px 32px rgba(0,0,0,.6)">
 <div style="flex:1;min-width:260px">
   <p style="margin:0 0 3px;font-size:13px;font-weight:600;color:#e8f0f8">🍪 Cookies</p>
-  <p style="margin:0;font-size:12px;color:#8ca4bf;line-height:1.55">Usamos Google Analytics y AdSense. Todo el cálculo es local en tu navegador.
+  <p style="margin:0;font-size:12px;color:#8ca4bf;line-height:1.55">Con tu permiso usamos cookies de Google Analytics y AdSense. Todo el cálculo es local en tu navegador.
     <a href="/cookies.html" style="color:#00d4a0;text-decoration:none">Política de cookies</a></p>
 </div>
 <div style="display:flex;gap:10px;flex-shrink:0">
@@ -1210,8 +1215,8 @@ gap:16px;flex-wrap:wrap;box-shadow:0 -4px 32px rgba(0,0,0,.6)">
 </div>
 <script>
 (function(){if(!localStorage.getItem('ck'))document.getElementById('cb').style.display='flex';})();
-function ckYes(){localStorage.setItem('ck','y');document.getElementById('cb').style.display='none';}
-function ckNo(){localStorage.setItem('ck','n');document.getElementById('cb').style.display='none';}
+function ckYes(){localStorage.setItem('ck','y');gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});document.getElementById('cb').style.display='none';}
+function ckNo(){localStorage.setItem('ck','n');gtag('consent','update',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});document.getElementById('cb').style.display='none';}
 </script>
 <script src="/assets/ux-tooltips.js"></script>
 </body>

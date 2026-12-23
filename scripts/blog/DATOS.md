@@ -20,7 +20,7 @@ Solo se pueden dar como ciertas estas cifras, las que calcule `calc.js` y las qu
 - Ahorro: 19 % hasta 6.000; 21 % hasta 50.000; 23 % hasta 200.000; 27 % hasta 300.000; 30 % resto.
 - Retención profesionales: 15 % (7 % año de inicio y dos siguientes).
 
-## Pensiones 2027 (RDL 46/2026, pendiente de convalidación)
+## Pensiones 2027 (RDL 46/2026, convalidado el 22/12/2026 según la prensa)
 - Revalorización 3,5 %. Máxima 3.481 €/mes, 48.734 €/año (14 pagas).
 - Mínimas jubilación 65 años (€/año): con cónyuge a cargo 20.088,60; sin cónyuge 14.266,00; cónyuge no a cargo 13.542,20. Menor de 65: 20.088,60 / 13.347,60 / 12.615,40. No contributivas: 10.045 €/año. Complemento brecha de género: 38,20 €/mes.
 - Edad ordinaria: 67 años; 65 con 38 años y 6 meses o más.
@@ -36,7 +36,7 @@ Solo se pueden dar como ciertas estas cifras, las que calcule `calc.js` y las qu
 ## Hipoteca y préstamo
 - Ley 5/2019: el banco paga notaría, registro, gestoría y AJD de la hipoteca; el cliente, la tasación.
 - Crédito al consumo: el RDL 44/2026 deroga la Ley 16/2011 desde su entrada en vigor (a los dos meses de publicarse; topes de coste a los tres: TAE máxima transitoria del 22 %).
-- Crédito al consumo (art. 30 y 46 RDL 44/2026): 14 días de desistimiento; compensación por amortizar a tipo fijo máx. 1 % (0,5 % si queda un año o menos).
+- Crédito al consumo (arts. 44 y 46 RDL 44/2026): 14 días de desistimiento; compensación por amortizar a tipo fijo máx. 1 % (0,5 % si queda un año o menos).
 - Fondo de Garantía de Depósitos: 100.000 € por titular y entidad.
 
 ## Prohibido

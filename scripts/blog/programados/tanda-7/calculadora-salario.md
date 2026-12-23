@@ -86,7 +86,7 @@ En adopción y acogimiento hay reglas propias sobre los tres años. No se aplica
 Se calcula proporcionalmente por meses, a razón de 100 € cada uno. Quien cumple los requisitos al alcanzar los 30 días cotizados tras el nacimiento recibe además 150 € en ese mes.
 ## El incremento por guardería
 Puede sumar hasta 1.000 € adicionales si has pagado guardería o centro infantil autorizado, con el límite del gasto efectivo no subvencionado. No computa lo que la empresa haya satisfecho como retribución en especie exenta.
-Ejemplo: 12 meses con requisitos y 700 € pagados de tu bolsillo en guardería dan 1.200 € más hasta 700 €, sujetos al cálculo por meses completos.
+Ejemplo: 12 meses con requisitos y 700 € pagados de tu bolsillo en guardería dan 1.200 € de deducción por maternidad más un incremento por guardería de hasta 700 €, sujetos al cálculo por meses completos.
 ## Cobro anticipado
 Puede solicitarse a la Agencia Tributaria el abono mensual. Si lo cobras así, no vuelves a restarlo de la cuota. Comunica los cambios, como una baja en la Seguridad Social, para evitar tener que devolver cantidades.
 ## Ejemplo de un año con cambios

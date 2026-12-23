@@ -70,17 +70,17 @@ Estado a 2026-12-22: 50 artículos por web (400 en total).
 
 ## Artículos programados
 
-Cola en `scripts/blog/programados/AAAA-MM-DD/<site>.md`: 8 tandas (7/01 a 22/04/2027), 10 artículos por web. `.github/workflows/publicar-programados.yml` publica cada día la tanda vencida (mínimo 14 días entre tandas), hace push a `main`, despliega y sincroniza `dev`. **Solo funciona con el workflow en `main`.**
+Cola en `scripts/blog/programados/tanda-N/<site>.md` (80 por web). `.github/workflows/publicar-programados.yml` ejecuta cada día `scripts/blog/publicar.py`: como máximo un artículo por web cada 2 días, alternando las webs; hace push a `main`, despliega y sincroniza `dev`. David autorizó esta publicación automática el 23/12/2026. La cola se agota hacia el 31/05/2027.
 
+- Antes de tocar la cola o `apps/`, `git pull`: el workflow hace commits a diario en `main`.
 - Revisar la cola: `python scripts/blog/revisar_cola.py`
-- Retrasar una tanda: renombrar su carpeta. Quitar un artículo: borrar su bloque y las referencias `r:` que lo citen.
+- Quitar un artículo: borrar su bloque. Parar la publicación: desactivar el workflow en Actions.
 - Cifras permitidas: `scripts/blog/DATOS.md`. Ejemplos: `node scripts/blog/calc.js "..."`. Fuentes: `scripts/blog/fuentes.py`.
-- Antes de rellenar la cola otra vez, a mediados de abril de 2027.
 
 ## Pendiente
 
 Las tareas con fecha están en `tasks.json`. Además:
 
-- Las calculadoras todavía no se han revisado con las cifras de 2027.
+- Cuando cambie la normativa (nuevo gobierno en 2027, BOE), actualizar calculadoras, `DATOS.md`, artículos publicados y cola.
 - Los bloques de anuncios AdSense siguen comentados con `data-ad-slot="XXXXXXXXXX"`.
 - GitHub desactiva los workflows programados tras un periodo sin actividad en el repo (monitor, informe diario, recordatorios). Se reactivan en la pestaña Actions o con `gh workflow enable`.

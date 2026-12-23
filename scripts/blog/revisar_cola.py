@@ -3,13 +3,14 @@
 
 Uso desde la raíz: python scripts/blog/revisar_cola.py [site]
 """
-import os, re, shutil, subprocess, sys, tempfile
+import datetime, os, re, shutil, subprocess, sys, tempfile
 from collections import Counter
 from pathlib import Path
 
 RAIZ = Path.cwd()
 sys.path.insert(0, str(RAIZ / "scripts/blog"))
 import generar
+import publicar
 
 solo = sys.argv[1] if len(sys.argv) > 1 else None
 tandas = sorted(d for d in (RAIZ / "scripts/blog/programados").iterdir() if d.is_dir())
@@ -21,16 +22,13 @@ for site in sites:
     total = 0
     for tanda in tandas:
         src = tanda / f"{site}.md"
-        if not src.exists():
-            errores.append(f"{tanda.name}/{site}: falta el fichero")
+        if not src.exists():  # ya publicado entero
             continue
         try:
             arts = generar.parse(src.read_text(encoding="utf-8"))
         except Exception as e:
             errores.append(f"{tanda.name}/{site}: formato no válido ({e!r})")
             continue
-        if len(arts) != 10:
-            errores.append(f"{tanda.name}/{site}: {len(arts)} artículos, deben ser 10")
         nuevos = [a["slug"] for a in arts]
         for s in {x for x in nuevos if nuevos.count(x) > 1 or x in disponibles}:
             errores.append(f"{tanda.name}/{site}: slug repetido {s}")
@@ -60,19 +58,30 @@ for site in sites:
     errores += [f"{site}: título repetido «{t}»" for t, n in titulos.items() if n > 1]
     print(f"{site}: {total} artículos en cola")
 
-if not errores and not solo:  # simulación completa en una copia
+if not errores and not solo:  # simula el goteo completo en una copia
     with tempfile.TemporaryDirectory() as tmp:
+        shutil.copytree(RAIZ / "scripts/blog", Path(tmp) / "scripts/blog")
         for site in sites:
             shutil.copytree(RAIZ / "apps" / site / "blog", Path(tmp) / "apps" / site / "blog")
             shutil.copy(RAIZ / "apps" / site / "sitemap.xml", Path(tmp) / "apps" / site)
         os.chdir(tmp)
-        for tanda in tandas:
-            generar.main(tanda, tanda.name)
+        dia = datetime.date.today()
+        salida = sys.stdout
+        with open(os.devnull, "w") as nada:
+            sys.stdout = nada
+            for _ in range(600):
+                if not publicar.pendientes():
+                    break
+                publicar.main(dia)
+                dia += datetime.timedelta(days=1)
+            sys.stdout = salida
+        print("La cola se agota el", dia - datetime.timedelta(days=1), "· pendientes:", publicar.pendientes())
+        sobran = publicar.pendientes()
         r = subprocess.run([sys.executable, str(RAIZ / "scripts/blog/validar.py")], capture_output=True, text=True, encoding="utf-8")
         print(r.stdout)
         os.chdir(RAIZ)
-        if r.returncode:
-            errores.append("la simulación de publicación no pasa validar.py")
+        if r.returncode or sobran:
+            errores.append("la simulación de publicación falla")
 
 print(f"Problemas: {len(errores)}")
 print("\n".join(errores[:80]))

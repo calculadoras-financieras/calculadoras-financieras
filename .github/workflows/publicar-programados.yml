@@ -4,6 +4,9 @@ name: 📝 Publicar artículos programados
 on:
   schedule:
     - cron: '30 6 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publicar-programados.yml', 'scripts/blog/publicar.py']
   workflow_dispatch:
 
 permissions:
@@ -25,7 +28,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Publicar la tanda que toque
+      - name: Publicar lo que toque hoy
         run: |
           python scripts/blog/publicar.py
           python scripts/blog/validar.py
@@ -37,9 +40,22 @@ jobs:
           if [ -z "$(git status --porcelain)" ]; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add apps scripts/blog
-          git commit -m "feat(blog): tanda programada de artículos"
+          git add -A apps scripts/blog
+          git commit -m "feat(blog): publicación programada"
           git push origin main
           # Los push hechos con GITHUB_TOKEN no disparan workflows: se lanza el despliegue a mano
-          gh workflow run deploy.yml --ref main
+          gh workflow run deploy.yml --ref main -f target=all
           git push origin main:dev || echo "dev ha divergido de main; fusionar a mano"
+
+      - name: Aviso por Telegram (fallo o cola casi vacía)
+        if: always()
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ESTADO: ${{ job.status }}
+        run: |
+          QUEDAN=$(find scripts/blog/programados -name '*.md' -exec cat {} + | grep -c '^=== ' || true)
+          if [ "$ESTADO" != "success" ]; then TEXTO="⚠️ Ha fallado la publicación programada del blog. Revisar en GitHub Actions."
+          elif [ "$QUEDAN" -le 80 ] && [ "$(date +%u)" = "1" ]; then TEXTO="📝 Quedan $QUEDAN artículos en la cola del blog. Hay que preparar más."
+          else exit 0; fi
+          curl -s -X POST "https://api.telegram.org/bot${TOKEN}/sendMessage" -d "chat_id=${CHAT}" --data-urlencode "text=${TEXTO}" > /dev/null

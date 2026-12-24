@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: '*/15 * * * *'
   workflow_dispatch:
+
+concurrency: monitor-sites
+
 jobs:
   monitor:
     runs-on: ubuntu-latest
@@ -12,4 +15,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+      # Estado de la ejecución anterior: sin él se avisaría cada 15 minutos de la misma caída
+      - uses: actions/cache/restore@v4
+        with:
+          path: monitor-state.json
+          key: monitor-state-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: monitor-state-
       - run: node scripts/monitor-v3.js
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MONITOR_STATE: monitor-state.json
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: monitor-state.json
+          key: monitor-state-${{ github.run_id }}-${{ github.run_attempt }}

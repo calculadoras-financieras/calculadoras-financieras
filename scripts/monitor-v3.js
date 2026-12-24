@@ -15,7 +15,7 @@ const fs      = require('fs');
 const path    = require('path');
 
 // Archivo de estado para detectar recuperaciones (persiste entre runs via cache de GH Actions)
-const STATE_FILE = path.join(process.env.RUNNER_TEMP || '/tmp', 'monitor-state.json');
+const STATE_FILE = process.env.MONITOR_STATE || path.join(process.env.RUNNER_TEMP || '/tmp', 'monitor-state.json');
 
 function loadState() {
   try { return JSON.parse(fs.readFileSync(STATE_FILE, 'utf8')); } catch { return {}; }
@@ -79,19 +79,22 @@ const CHECKS = [
   { id: 'prestamo',     label: 'Calculadora Préstamo',  url: 'https://calculadora-prestamo.es',                                           exp: 200, content: 'préstamo'     },
   { id: 'salario',      label: 'Calculadora Salario',   url: 'https://calculadora-salario.com',                                            exp: 200, content: 'salario'      },
   // Páginas legales
-  { id: 'legal-hub',    label: 'Legal Hub',             url: 'https://calculadoras-financieras.es/legal/aviso-legal.html',                 exp: 200 },
-  { id: 'legal-hip',    label: 'Legal Hipoteca',        url: 'https://simular-hipoteca.es/aviso-legal.html',                              exp: 200 },
+  { id: 'legal-hub',    label: 'Legal Hub',             url: 'https://calculadoras-financieras.es/legal/aviso-legal',                 exp: 200 },
+  { id: 'legal-hip',    label: 'Legal Hipoteca',        url: 'https://simular-hipoteca.es/aviso-legal',                              exp: 200 },
   // Blog (verifica que los artículos existen y no redirigen a la calculadora)
-  { id: 'blog-hip',     label: 'Blog Hipoteca',         url: 'https://simular-hipoteca.es/blog/como-calcular-cuota-hipoteca-2026.html',    exp: 200, content: 'hipoteca'     },
-  { id: 'blog-irpf',    label: 'Blog IRPF',             url: 'https://calculadora-irpf.es/blog/tramos-irpf-2025-tipos-limites.html',       exp: 200, content: 'IRPF'         },
-  { id: 'blog-ahorro',  label: 'Blog Ahorro',           url: 'https://calculadora-ahorro.es/blog/calcular-cuanto-ahorrar-cada-mes.html',   exp: 200, content: 'ahorro'       },
-  { id: 'blog-salario', label: 'Blog Salario',          url: 'https://calculadora-salario.com/blog/salario-bruto-vs-salario-neto.html',    exp: 200, content: 'salario'      },
+  { id: 'blog-hip',     label: 'Blog Hipoteca',         url: 'https://simular-hipoteca.es/blog/como-calcular-cuota-hipoteca-2026',    exp: 200, content: 'hipoteca'     },
+  { id: 'blog-irpf',    label: 'Blog IRPF',             url: 'https://calculadora-irpf.es/blog/tramos-irpf-2025-tipos-limites',       exp: 200, content: 'IRPF'         },
+  { id: 'blog-ahorro',  label: 'Blog Ahorro',           url: 'https://calculadora-ahorro.es/blog/calcular-cuanto-ahorrar-cada-mes',   exp: 200, content: 'ahorro'       },
+  { id: 'blog-salario', label: 'Blog Salario',          url: 'https://calculadora-salario.com/blog/salario-bruto-vs-salario-neto',    exp: 200, content: 'salario'      },
   // ads.txt (necesario para AdSense)
   { id: 'ads-hub',      label: 'ads.txt Hub',           url: 'https://calculadoras-financieras.es/ads.txt',                               exp: 200, content: 'pub-'         },
   { id: 'ads-hip',      label: 'ads.txt Hipoteca',      url: 'https://simular-hipoteca.es/ads.txt',                                       exp: 200, content: 'pub-'         },
   // Sitemaps
   { id: 'sitemap-hub',  label: 'Sitemap Hub',           url: 'https://calculadoras-financieras.es/sitemap.xml',                           exp: 200, content: 'urlset'        },
   { id: 'sitemap-hip',  label: 'Sitemap Hipoteca',      url: 'https://simular-hipoteca.es/sitemap.xml',                                   exp: 200, content: 'urlset'        },
+  // Una página inexistente debe dar 404, no la portada
+  { id: '404-hub',      label: 'Página 404 Hub',        url: 'https://calculadoras-financieras.es/no-existe',                             exp: 404 },
+  { id: '404-hip',      label: 'Página 404 Hipoteca',   url: 'https://simular-hipoteca.es/no-existe',                                     exp: 404 },
 ];
 
 // ── MAIN ───────────────────────────────────────────────────────────────────
@@ -105,7 +108,11 @@ async function main() {
   // Todos los checks en paralelo para máxima velocidad
   const results = await Promise.all(
     CHECKS.map(async (c) => {
-      const r = await checkSite(c.url, c.exp || 200, c.content || null);
+      let r = await checkSite(c.url, c.exp || 200, c.content || null);
+      if (!r.ok) { // segundo intento: evita avisar por un corte puntual
+        await new Promise(res => setTimeout(res, 20000));
+        r = await checkSite(c.url, c.exp || 200, c.content || null);
+      }
       return { ...c, ...r };
     })
   );

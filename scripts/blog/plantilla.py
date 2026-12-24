@@ -80,7 +80,7 @@ def article_html(site_key, article, today, updated):
     """Genera HTML completo de un artículo."""
     s = SITES[site_key]
     domain = s["domain"]
-    url = f"https://{domain}/blog/{article['slug']}.html"
+    url = f"https://{domain}/blog/{article['slug']}"
     bc_label = article.get("breadcrumb", article["title"][:40])
 
     # Nav cross-site
@@ -135,7 +135,7 @@ def article_html(site_key, article, today, updated):
 
     # Related articles
     related_items = "".join(
-        f'<li><a href="{r["slug"]}.html">{r["label"]}</a></li>'
+        f'<li><a href="{r["slug"]}">{r["label"]}</a></li>'
         for r in article["related"]
     )
 
@@ -197,7 +197,8 @@ footer a{{color:#10B981;text-decoration:none}}
 <script type="application/ld+json">{json.dumps(schema_article, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(schema_breadcrumb, ensure_ascii=False)}</script>
 <link rel="icon" type="image/svg+xml" href="{FAVICON}">
-{schema_faq}</head>
+{schema_faq}<script src="/assets/medicion.js" defer></script>
+</head>
 <style>
 html{{background:#1b2838}}
 body{{background:#1b2838!important;color:#c8d8e8!important}}
@@ -242,7 +243,7 @@ li{{color:#a8c4d8}}
 <nav class="cl-bar" aria-label="Otras calculadoras">
 {nav_html}
 </nav>
-<nav class="breadcrumb"><a href="/">← {s['calc_name']}</a> / <a href="index.html">Blog</a> / {bc_label}</nav>
+<nav class="breadcrumb"><a href="/">← {s['calc_name']}</a> / <a href="./">Blog</a> / {bc_label}</nav>
 
 <h1>{article['h1']}</h1>
 <p><em>Actualizado: {updated}</em></p>
@@ -258,14 +259,14 @@ li{{color:#a8c4d8}}
 
 <footer>
   <p>{article['footer_note']}</p>
-  <p style="margin-top:.5rem">Ver también: {' · '.join(f'<a href="{r["slug"]}.html">{r["label"]}</a>' for r in article['related'])} · <a href="/">{s['calc_name']}</a></p>
+  <p style="margin-top:.5rem">Ver también: {' · '.join(f'<a href="{r["slug"]}">{r["label"]}</a>' for r in article['related'])} · <a href="/">{s['calc_name']}</a></p>
 </footer>
 <aside style="background:#253545;border:1px solid #3d5470;border-radius:12px;padding:22px;margin:2.5rem 0">
   <p style="font-size:.8rem;font-weight:600;color:#00e5a8;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px">Más artículos</p>
   <ul style="list-style:none;display:flex;flex-direction:column;gap:10px">
     {related_items}
   </ul>
-  <a href="index.html" style="display:inline-block;margin-top:16px;font-size:.85rem;color:#94a3b8;text-decoration:none">← Ver todos los artículos del blog</a>
+  <a href="./" style="display:inline-block;margin-top:16px;font-size:.85rem;color:#94a3b8;text-decoration:none">← Ver todos los artículos del blog</a>
 </aside>
 </body>
 </html>

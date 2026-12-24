@@ -63,7 +63,9 @@ if not errores and not solo:  # simula el goteo completo en una copia
         shutil.copytree(RAIZ / "scripts/blog", Path(tmp) / "scripts/blog")
         for site in sites:
             shutil.copytree(RAIZ / "apps" / site / "blog", Path(tmp) / "apps" / site / "blog")
-            shutil.copy(RAIZ / "apps" / site / "sitemap.xml", Path(tmp) / "apps" / site)
+            (Path(tmp) / "apps" / site / "assets").mkdir()
+            for fichero in ("sitemap.xml", "404.html", "assets/medicion.js"):
+                shutil.copy(RAIZ / "apps" / site / fichero, Path(tmp) / "apps" / site / fichero)
         os.chdir(tmp)
         dia = datetime.date.today()
         salida = sys.stdout
@@ -77,7 +79,7 @@ if not errores and not solo:  # simula el goteo completo en una copia
             sys.stdout = salida
         print("La cola se agota el", dia - datetime.timedelta(days=1), "· pendientes:", publicar.pendientes())
         sobran = publicar.pendientes()
-        r = subprocess.run([sys.executable, str(RAIZ / "scripts/blog/validar.py")], capture_output=True, text=True, encoding="utf-8")
+        r = subprocess.run([sys.executable, str(RAIZ / "scripts/blog/validar.py")], capture_output=True, text=True, encoding="utf-8", env={**os.environ, "PYTHONUTF8": "1"})
         print(r.stdout)
         os.chdir(RAIZ)
         if r.returncode or sobran:

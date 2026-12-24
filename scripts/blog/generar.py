@@ -124,18 +124,18 @@ def main(lote, fecha):
         sitemap = sitemap_path.read_text(encoding="utf-8")
         for a in arts:
             slug = a["slug"]
-            url = f"https://{domain}/blog/{slug}.html"
+            url = f"https://{domain}/blog/{slug}"
             path = blog / f"{slug}.html"
             if not path.exists():
                 path.write_text(article_html(site, a, fecha, mes), encoding="utf-8", newline="\n")
                 total += 1
-            if url not in sitemap:
+            if f"<loc>{url}</loc>" not in sitemap:
                 sitemap = sitemap.replace("</urlset>", f"  <url>\n    <loc>{url}</loc>\n    <lastmod>{fecha}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n</urlset>")
-            if f'href="{slug}.html"' in index:
+            if f'href="{slug}"' in index:
                 continue
             num = max(map(int, re.findall(r'<div class="article-num">(\d+)', index))) + 1
             card = f'''        <article class="article-card">
-            <a href="{slug}.html" class="article-link">
+            <a href="{slug}" class="article-link">
                 <div class="article-num">{num:02d}</div>
                 <div class="article-content">
                     <h2 class="article-title">{html.escape(a["title"], quote=False)}</h2>
@@ -150,8 +150,8 @@ def main(lote, fecha):
         cards = index.count('<article class="article-card">')
         index = re.sub(r'(<span class="header-count">)\d+', rf"\g<1>{cards}", index)
         lista = []
-        for pos, (slug, titulo) in enumerate(re.findall(r'href="([^"/]+)\.html" class="article-link">.*?<h2 class="article-title">(.*?)</h2>', index, re.S), 1):
-            lista.append({"@type": "ListItem", "position": pos, "name": html.unescape(titulo.strip()), "url": f"https://{domain}/blog/{slug}.html"})
+        for pos, (slug, titulo) in enumerate(re.findall(r'href="([^"/]+)" class="article-link">.*?<h2 class="article-title">(.*?)</h2>', index, re.S), 1):
+            lista.append({"@type": "ListItem", "position": pos, "name": html.unescape(titulo.strip()), "url": f"https://{domain}/blog/{slug}"})
 
         def actualiza(m):
             datos = json.loads(m[2])

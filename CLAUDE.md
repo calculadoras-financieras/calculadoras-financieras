@@ -73,9 +73,11 @@ Estado a 2026-12-22: 50 artículos por web (400 en total).
 - Las direcciones públicas van **sin `.html`** (enlaces, canonical, sitemap): Cloudflare Pages redirige las que lo llevan. Los ficheros sí conservan la extensión.
 - Cada web tiene su `404.html`. Sin él, Pages sirve la portada con código 200 en cualquier dirección inexistente.
 - `apps/<site>/assets/medicion.js` (idéntico en las 8 webs) pone el aviso de cookies y Analytics en blog, glosario, metodología y quiénes somos. Analytics solo se carga al aceptar y nunca en `*.pages.dev`.
-- `monitor-v3.yml` (caídas) y `daily-report-v2.yml` (informe diario) avisan por Telegram. Los registros de Actions son públicos: no imprimir en ellos datos de tráfico ni de ingresos.
+- `monitor-v3.yml` (caídas) y `daily-report-v2.yml` (informe diario) avisan por Telegram. El informe incluye las visitas de Analytics (`scripts/trafico.js`). Los registros de Actions son públicos: no imprimir en ellos datos de tráfico ni de ingresos.
 
 ## Artículos programados
+
+**En pausa desde el 25/12/2026** por decisión de David, hasta tener datos de tráfico. Reactivar solo si lo pide: `gh workflow enable publicar-programados.yml`.
 
 Cola en `scripts/blog/programados/tanda-N/<site>.md` (80 por web). `.github/workflows/publicar-programados.yml` ejecuta cada día `scripts/blog/publicar.py`: como máximo un artículo por web cada 2 días, alternando las webs; hace push a `main`, despliega y sincroniza `dev`. David autorizó esta publicación automática el 23/12/2026. La cola se agota hacia el 31/05/2027.
 

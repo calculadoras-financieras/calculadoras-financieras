@@ -9,6 +9,8 @@
 
 'use strict';
 
+const { lineasTrafico } = require('./trafico');
+
 const TG_BOT  = process.env.TELEGRAM_BOT_TOKEN;
 const TG_CHAT = process.env.TELEGRAM_CHAT_ID;
 
@@ -54,6 +56,15 @@ async function main() {
   const down    = results.filter(s => !s.ok);
   const avgMs   = Math.round(up.reduce((a, s) => a + s.ms, 0) / (up.length || 1));
 
+  // Visitas: si fallan, el informe sale igual e indica el motivo
+  let trafico, errorTrafico = '';
+  try {
+    trafico = await lineasTrafico(SITES);
+  } catch (e) {
+    errorTrafico = e.message;
+    trafico = [`👥 Visitas no disponibles — ${errorTrafico}`];
+  }
+
   // Construir mensaje
   const lines = [
     `📊 <b>Informe diario — CalculadorasFinancieras.es</b>`,
@@ -65,6 +76,8 @@ async function main() {
     up.length === SITES.length
       ? `✅ <b>Todos los sites están online</b> · Tiempo medio: ${avgMs}ms`
       : `⚠️ <b>${down.length} site(s) con problemas</b> · ${up.length}/${SITES.length} online`,
+    ``,
+    ...trafico,
     ``,
     `🔗 <a href="https://analytics.google.com/analytics/web/#/p${process.env.GA4_PROPERTY_ID || ''}/reports/intelligenthome">Ver tráfico en GA4</a>`,
     `📈 <a href="https://dash.cloudflare.com">Cloudflare Dashboard</a>`,
@@ -85,6 +98,7 @@ async function main() {
   }
 
   console.log(`Informe enviado OK — ${up.length}/${SITES.length} sites online`);
+  console.log(errorTrafico ? `Visitas: ERROR — ${errorTrafico}` : 'Visitas: incluidas');
 }
 
 main().catch(e => {

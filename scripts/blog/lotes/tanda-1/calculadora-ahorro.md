@@ -35,3 +35,36 @@ Una vez montado, el calendario pide poco trabajo. Reserva diez minutos al final 
 = Solo si el fraccionamiento no tiene recargo. Pregunta el precio total en pago anual y fraccionado; si la diferencia es apreciable, tu hucha mensual te permite pagar de una vez.
 f: bde
 
+=== calcular-tasa-de-ahorro | Tasa de ahorro: cómo calcularla y para qué sirve
+d: La tasa de ahorro es lo que ahorras dividido entre tus ingresos netos. Aprende a calcularla bien, con ejemplos, y a usarla para medir tu avance.
+b: Tasa de ahorro
+r: calcular-cuanto-ahorrar-cada-mes, regla-50-30-20-como-presupuestar, presupuesto-anual-gastos-irregulares
+La tasa de ahorro se calcula dividiendo lo que ahorras en un periodo entre tus ingresos netos del mismo periodo y multiplicando por 100. Si ingresas 1.800 € y al final del mes has conservado 270 €, tu tasa es del 15 %. Es más útil que la cifra en euros porque permite compararte contigo mismo aunque cambie tu sueldo.
+## Qué cuenta y qué no
+En los ingresos incluye la nómina neta, las pagas extra cuando se cobran, trabajos puntuales y prestaciones. No incluyas préstamos: es dinero que tendrás que devolver.
+Como ahorro cuenta lo que queda sin gastar y no está comprometido. El dinero apartado para el seguro de abril no es ahorro real, sino un gasto aplazado. La parte de una cuota de préstamo que devuelve capital reduce tu deuda; puedes anotarla en una línea aparte, pero no la mezcles.
+## Calcula la tasa anual, no solo la mensual
+Un mes aislado engaña: diciembre suele salir mal y el mes de la paga extra, muy bien. Este supuesto lo muestra.
+| Periodo | Ingresos netos | Ahorro | Tasa |
+| Mes normal | 1.800 € | 270 € | 15 % |
+| Mes con extra | 3.400 € | 1.200 € | 35,3 % |
+| Diciembre | 1.800 € | -150 € | -8,3 % |
+| Año completo | 24.800 € | 3.720 € | 15 % |
+Para el año, suma todos los ingresos y todo el ahorro y divide una sola vez. No promedies los porcentajes mensuales, porque daría el mismo peso a meses con ingresos muy distintos.
+## Cómo subirla poco a poco
+Cada punto de tasa sobre 1.800 € mensuales son 18 € al mes, 216 € al año. Pasar del 10 % al 15 % equivale a encontrar 90 € mensuales.
+- Automatiza una transferencia el día de cobro con tu tasa actual.
+- Súbela un punto cada trimestre.
+- Cuando llegue un aumento de sueldo, destina al ahorro al menos la mitad de la diferencia.
+- Revisa los gastos fijos antes que los pequeños: se deciden una vez y ahorran todos los meses.
+## Qué tasa es razonable
+No existe un porcentaje correcto para todo el mundo. La referencia del 20 % de la regla 50/30/20 es orientativa y puede ser inalcanzable con un alquiler alto o muy baja si vives sin gastos de vivienda. Lo que importa es que la tasa cubra tus objetivos: si necesitas 6.000 € en 24 meses, son 250 € al mes, y con 1.800 € de ingresos eso supone un 13,9 %.
+Ten presente que la tasa de una etapa no se traslada a la siguiente. Una mudanza o un nacimiento la bajan durante meses sin que hayas gestionado peor. Anota junto a cada año qué pasó, para interpretar la serie con justicia.
+## Una plantilla para seguirla
+Basta una hoja con cinco columnas: mes, ingresos netos, gasto, ahorro y tasa. Añade una columna de notas para explicar los meses raros, como una mudanza o una paga atrasada. Cuando tengas doce filas, podrás calcular la tasa de los últimos doce meses cada vez que cierres uno nuevo, restando el más antiguo. Esa media móvil elimina el efecto de las estaciones y muestra con bastante claridad si tus cambios están funcionando.
+? ¿Debo calcularla sobre el sueldo bruto o el neto?
+= Sobre el neto, que es el dinero sobre el que decides. Si algún mes comparas con otra persona, comprueba que ambos usáis la misma base.
+? ¿Una tasa negativa significa que voy mal?
+= Un mes negativo puede ser normal si el gasto estaba previsto y ahorrado antes. Una tasa anual negativa indica que estás tirando de reservas o de deuda y conviene revisar el presupuesto.
+f: bde
+

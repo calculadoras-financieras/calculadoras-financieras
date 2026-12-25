@@ -36,3 +36,37 @@ Aprovecha también para revisar los datos de cabecera, que casi nadie lee: la an
 = Compara concepto por concepto con el último recibo del formato anterior y pide una equivalencia si algún importe ha cambiado de nombre.
 f: et, lgss
 
+=== retencion-irpf-como-se-calcula-2027 | Retención de IRPF en la nómina: cómo se calcula el %
+d: Cómo obtiene la empresa tu porcentaje de retención en 2027, qué datos usa y ejemplos para sueldos de 24.000 a 36.000 euros.
+b: Cálculo de la retención
+r: como-revisar-nomina-paso-a-paso, modelo-145-datos-empresa-irpf, subir-retencion-irpf-voluntaria
+El porcentaje de retención no es un tipo fijo por tramo: la empresa estima cuánto IRPF te correspondería en todo el año con tus retribuciones previstas y tus circunstancias, y divide esa cuota entre lo que te va a pagar. El resultado, con dos decimales, es el porcentaje que ves en la nómina.
+## El cálculo en cinco pasos
+- Retribuciones previstas para el año, fijas y variables.
+- Menos cotizaciones, los 2.000 € de otros gastos y, en sueldos bajos, la reducción por rendimientos del trabajo.
+- A esa base se le aplica la escala de retención.
+- Se resta lo que corresponde al mínimo personal y familiar.
+- La cuota se divide entre las retribuciones y se multiplica por 100.
+## Ejemplos sin hijos
+Cifras estimadas para contrato indefinido, soltero sin hijos, usando la escala estatal duplicada como aproximación a la retención.
+| Bruto anual | Cuota estimada | Retención aproximada |
+| 24.000 € | 3.241,56 € | 13,51 % |
+| 28.000 € | 4.363,32 € | 15,58 % |
+| 32.000 € | 5.485,08 € | 17,14 % |
+| 36.000 € | 6.606,84 € | 18,35 % |
+Fíjate en que pasar de 24.000 a 36.000 € no multiplica el porcentaje: sube menos de cinco puntos, porque los primeros euros siguen tributando a tipos bajos.
+## Retención no es lo mismo que impuesto final
+La retención es un pago a cuenta. La cuota definitiva se calcula en la declaración de la renta, con la escala de tu comunidad y las deducciones que te correspondan. Si te retuvieron de más, se devuelve; si fue de menos, pagas la diferencia.
+## Cuándo puede cambiar durante el año
+El porcentaje se revisa cuando varían los datos de partida: una subida o bajada de sueldo, un ascenso, el nacimiento de un hijo, un contrato que se prolonga o un traslado. En esa regularización se descuenta lo ya retenido y se reparte el resto entre los meses que faltan, por eso a veces el porcentaje nuevo parece desproporcionado en noviembre o diciembre.
+## Qué puede hacer que tu porcentaje no coincida con estas cifras
+Las tablas anteriores son de un caso muy limpio: un solo pagador, todo el año, sin variable ni especie. En la práctica hay varias razones para que tu nómina muestre otra cifra. Un bonus previsto se incluye en las retribuciones anuales desde enero y sube el porcentaje de todos los meses. La retribución en especie sujeta también suma. Los hijos, los ascendientes o una discapacidad lo bajan. Y un préstamo por la vivienda habitual con derecho a la deducción del régimen transitorio puede restarle dos puntos.
+Si quieres comprobarlo, pide a la empresa dos datos: la retribución anual que ha estimado y la situación familiar que tiene registrada. Con eso puedes reconstruir el cálculo de forma aproximada. Cuando la previsión está muy lejos de lo que realmente vas a cobrar, por exceso o por defecto, merece la pena avisar pronto, porque cuanto antes se regularice, menos brusco será el ajuste en los meses finales. No olvides que un porcentaje bajo no siempre es una buena noticia: puede significar un pago pendiente al declarar.
+? ¿Puede la empresa ponerme el porcentaje que quiera?
+= No puede aplicar uno inferior al que resulta del cálculo reglamentario. Tú sí puedes pedir por escrito uno superior.
+? ¿La comunidad autónoma cambia mi retención?
+= La retención general se calcula con la misma escala en el territorio común; las diferencias autonómicas aparecen al presentar la declaración.
+? ¿El porcentaje de enero se mantiene todo el año?
+= Se mantiene mientras no cambien los datos que se usaron para calcularlo; si cambian, la empresa regulariza.
+f: rirpf, lirpf
+

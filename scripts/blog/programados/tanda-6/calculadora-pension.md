@@ -21,7 +21,7 @@ Cuando la muerte deriva de una enfermedad común no sobrevenida tras el vínculo
 4. Libro de familia, si hay hijos.
 ## Plazo
 El derecho es imprescriptible, pero los efectos económicos solo se retrotraen tres meses desde la solicitud. Si pasan diez meses, se pierden siete mensualidades. Conviene tramitarlo pronto, aunque la documentación no esté completa.
-Las cuantías mínimas de viudedad de 2027 van desde 10.810,80 € anuales para menores de 60 hasta 20.088,60 € con cargas familiares, según el RDL 46/2026, pendiente de convalidación.
+Las cuantías mínimas de viudedad de 2027 van desde 10.810,80 € anuales para menores de 60 hasta 20.088,60 € con cargas familiares, según el RDL 46/2026, convalidado por el Congreso.
 ## Si el fallecido estaba en paro
 La percepción de la prestación contributiva por desempleo es situación asimilada al alta, de modo que se aplica la regla de los 500 días y no la de los 15 años. Quien había agotado todas las ayudas y no mantenía ninguna situación asimilada entra, en cambio, en el grupo de los que necesitan quince años.
 La diferencia es enorme para carreras cortas. Una persona con cuatro años cotizados que fallece mientras cobra el paro puede dejar derecho a viudedad; la misma persona, un año después de agotarlo y sin asimilación, probablemente no. Por eso importa mantener la inscripción como demandante de empleo y averiguar qué situaciones conservan la asimilación. Si la solicitud se deniega, revisa en la resolución cómo se ha calificado la situación en la fecha del fallecimiento, porque un error en ese punto cambia el requisito exigido y justifica presentar una reclamación en el plazo indicado.
@@ -216,7 +216,7 @@ Si el huérfano está estudiando y cumple los 25 durante el curso, la pensión s
 | Por beneficiario | 4.366,60 € |
 | Menor de 18 con discapacidad del 65 % o más | 8.579,20 € |
 | Incremento por orfandad absoluta, a repartir | 10.810,80 € |
-Son cifras del RDL 46/2026, pendiente de convalidación, y dependen de cumplir las condiciones de mínimos.
+Son cifras del RDL 46/2026, convalidado por el Congreso, y dependen de cumplir las condiciones de mínimos.
 **Compatibilidades.** La orfandad es compatible con rentas del trabajo del cónyuge del causante y del propio huérfano, dentro de los límites de edad e ingresos, y con la viudedad que cobre el otro progenitor. Se abona a quien tenga a su cargo al menor.
 **Qué revisar cada año:**
 1. Los ingresos previstos del huérfano a partir de los 21.
@@ -254,7 +254,7 @@ El desarrollo reglamentario concreta plazos y pruebas, y puede reconocer prestac
 | Por beneficiario, con carácter general | 4.366,60 € |
 | Un solo beneficiario de 65 o más, sin viudo ni huérfano | 10.540,60 € |
 | Un solo beneficiario menor de 65, sin viudo ni huérfano | 9.934,40 € |
-Están sujetas a las condiciones para recibir complemento y figuran en el RDL 46/2026, pendiente de convalidación.
+Están sujetas a las condiciones para recibir complemento y figuran en el RDL 46/2026, convalidado por el Congreso.
 **Ejemplo.** Hija de 52 años, soltera, que dejó su empleo hace 9 años para cuidar a su padre pensionista, sin otros ingresos. A su muerte puede solicitarla si acredita la convivencia, la dependencia y los cuidados.
 **Límite con las otras prestaciones.** La suma de las pensiones por fallecimiento no puede superar la base reguladora. Las de orfandad tienen preferencia, y entre los demás familiares existe un orden: nietos y hermanos menores o incapacitados, padres, abuelos y, por último, hijos y hermanos mayores de 45.
 ## Pruebas que conviene guardar
@@ -334,7 +334,7 @@ Cuando concurren orfandad y pensiones en favor de familiares, tienen prioridad l
 **Comprobaciones.** Revisa en la resolución la base reguladora, el porcentaje de cada beneficiario y la reducción aplicada. Cuando un hijo deja de tener derecho, consulta cómo se recalculan las cantidades de los demás.
 ## Cómo repartir mentalmente la base
 Antes de que llegue la resolución, puede hacerse una estimación rápida: calcula la base reguladora, aplica los porcentajes aproximados y comprueba si la suma pasa del 100 %. Si no pasa, no hay recorte. Con un solo hijo o dos, lo habitual en el ejemplo es quedar por debajo.
-Recuerda que las pensiones mínimas y sus complementos tienen reglas propias, de modo que la cifra final puede no coincidir con la suma de porcentajes. En hogares con bases modestas, el complemento puede elevar la viudedad con cargas familiares hasta 20.088,60 € anuales en 2027 si se cumplen las condiciones, y cada huérfano tiene su mínimo de 4.366,60 €. Las cifras son del RDL 46/2026, pendiente de convalidación. Revisa la situación cada vez que cambie el número de beneficiarios o las rentas de la familia.
+Recuerda que las pensiones mínimas y sus complementos tienen reglas propias, de modo que la cifra final puede no coincidir con la suma de porcentajes. En hogares con bases modestas, el complemento puede elevar la viudedad con cargas familiares hasta 20.088,60 € anuales en 2027 si se cumplen las condiciones, y cada huérfano tiene su mínimo de 4.366,60 €. Las cifras son del RDL 46/2026, convalidado por el Congreso. Revisa la situación cada vez que cambie el número de beneficiarios o las rentas de la familia.
 ? ¿Las revalorizaciones pueden hacer que la suma supere la base?
 = Sí, el límite se aplica a la determinación inicial y no a las actualizaciones posteriores.
 ? ¿La viudedad siempre es del 52 %?

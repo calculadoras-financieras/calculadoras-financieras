@@ -46,7 +46,7 @@ Eso significa que 38 años, 5 meses y 25 días no bastan. Antes de fijar la fech
 | 35 años, sigue trabajando | A los 67 tendrá 37 | 67 |
 El segundo caso es interesante: no hace falta esperar a los 67. En cuanto el periodo cotizado llega al umbral, habiendo cumplido ya 65, se reúne el requisito. En este ejemplo bastan cuatro meses más de trabajo.
 ## Qué cambia en la cuantía
-Con 38 años y 6 meses el porcentaje aplicable es del 100 % de la base reguladora. Si esa base es de 2.200 €, la pensión será de 2.200 € al mes en catorce pagas, con el límite de la pensión máxima, fijada para 2027 en 3.481 € por el RDL 46/2026, pendiente de convalidación.
+Con 38 años y 6 meses el porcentaje aplicable es del 100 % de la base reguladora. Si esa base es de 2.200 €, la pensión será de 2.200 € al mes en catorce pagas, con el límite de la pensión máxima, fijada para 2027 en 3.481 € por el RDL 46/2026, convalidado por el Congreso.
 Compáralo con jubilarse a esa misma edad con 38 años justos. A efectos de la anticipada, la edad legal que se toma es la que habrías tenido de seguir cotizando: en este caso, 65 años y 6 meses, así que el adelanto sería de 6 meses y no de 24. El coeficiente voluntario para quien tiene menos de 38 años y 6 meses cotizados sería entonces del 4 %. Sobre 2.200 €, la pensión quedaría en 2.112 €.
 La diferencia entre ambos escenarios es de 88 € al mes por solo seis meses de cotización, y además la reducción es permanente. Es un tramo de la carrera en el que merece la pena mirar las fechas con lupa.
 **Antes de comunicar la baja.** Pide una simulación oficial, confirma que no hay periodos pendientes de acreditar, como cotizaciones por parto o servicios en otros regímenes, y no presentes la baja voluntaria hasta tener la certeza de que el cómputo llega.
@@ -137,7 +137,7 @@ Para saber cuánto cobrarás al año, multiplica la pensión mensual por catorce
 | 1.900 € | 26.600 € | 2.216,67 € |
 | 2.500 € | 35.000 € | 2.916,67 € |
 | 3.481 € | 48.734 € | 4.061,17 € |
-La última fila es la pensión máxima de 2027 según el RDL 46/2026, pendiente de convalidación. Todas las cifras son brutas: la retención de IRPF reduce lo que llega a tu cuenta.
+La última fila es la pensión máxima de 2027 según el RDL 46/2026, convalidado por el Congreso. Todas las cifras son brutas: la retención de IRPF reduce lo que llega a tu cuenta.
 ## Cómo comparar con la nómina sin engañarte
 Muchas personas comparan su neto mensual de doce pagas con la pensión de una paga ordinaria y creen que la caída es mayor de lo que es, o al revés. Haz la comparación en términos anuales:
 1. Sueldo neto anual: supongamos 24.000 €.

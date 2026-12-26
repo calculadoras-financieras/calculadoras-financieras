@@ -71,7 +71,7 @@ b: Demora y tope
 r: pension-maxima-2027, jubilacion-demorada-4-por-ciento-ejemplo, demora-pago-unico-o-porcentaje-como-elegir
 Aunque tu pensión ya alcance el máximo, retrasar la jubilación sigue dando premio. El porcentaje que no puede aplicarse porque se topa se convierte en una cantidad anual calculada sobre la pensión máxima, redondeada a la unidad superior y abonada en catorce pagas.
 ## El cálculo con la máxima de 2027
-La pensión máxima de 2027 es de 48.734 € anuales, 3.481 € por paga, según el RDL 46/2026, pendiente de convalidación.
+La pensión máxima de 2027 es de 48.734 € anuales, 3.481 € por paga, según el RDL 46/2026, convalidado por el Congreso.
 | Años de demora | Porcentaje | Cantidad anual | Por paga, aproximada |
 | 1 | 4 % | 1.950 € | 139,29 € |
 | 2 | 8 % | 3.899 € | 278,50 € |

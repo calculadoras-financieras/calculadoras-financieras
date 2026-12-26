@@ -269,7 +269,7 @@ En el segundo caso, las bases acumuladas de pluriactividad solo sirven para la b
 Persona con 30 años como asalariada, base de 1.900 €, y 6 años simultáneos como autónoma con base de 1.000 €. No reúne derecho a pensión independiente como autónoma. Durante esos 72 meses, para la base reguladora se pueden sumar ambas: 2.900 €.
 La diferencia son 72 meses por 1.000 €, 72.000 €, que dividida entre 354,67 da 203 € más de base reguladora por paga, si todos esos meses entran en el periodo de cálculo.
 **Qué pasa con el tiempo.** Un mes cotizado en dos regímenes a la vez sigue siendo un mes: no se duplica para el porcentaje.
-**Límite común.** Aunque generes dos pensiones, la suma no puede superar la cuantía máxima vigente, 3.481 € mensuales en 2027 según el RDL 46/2026, pendiente de convalidación.
+**Límite común.** Aunque generes dos pensiones, la suma no puede superar la cuantía máxima vigente, 3.481 € mensuales en 2027 según el RDL 46/2026, convalidado por el Congreso.
 ## Antes de reducir tu cotización como autónomo
 1. Calcula cuántos años de solapamiento tendrás.
 2. Verifica si llegarás a causar pensión en cada régimen.

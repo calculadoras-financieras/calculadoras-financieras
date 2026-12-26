@@ -26,7 +26,7 @@ A partir del mes 249 el ritmo baja ligeramente. Con 36 años hay 252 meses adici
 ## Cuánto vale un año más
 En casi todo el recorrido, doce meses adicionales aportan 2,28 puntos. Sobre una base de 2.000 € equivalen a 45,60 € al mes y 638,40 € al año. En el último tramo el año vale algo menos: 2,16 puntos.
 Ten en cuenta que seguir trabajando también cambia la base reguladora, porque entran meses nuevos en el cálculo. Si tus sueldos recientes son más altos que los antiguos, el efecto se suma; si han bajado, el descarte de las peores mensualidades amortigua parte del golpe.
-**Dos límites que la tabla no muestra.** La pensión inicial no puede superar el máximo del año: en 2027 son 3.481 € al mes, según el Real Decreto-ley 46/2026, pendiente de convalidación al redactar esta guía. Y si la cuantía queda muy baja, puede entrar en juego el complemento a mínimos, que depende de tu situación familiar y de tus ingresos.
+**Dos límites que la tabla no muestra.** La pensión inicial no puede superar el máximo del año: en 2027 son 3.481 € al mes, según el Real Decreto-ley 46/2026, convalidado por el Congreso. Y si la cuantía queda muy baja, puede entrar en juego el complemento a mínimos, que depende de tu situación familiar y de tus ingresos.
 La escala solo mide cuánto cobras, no cuándo puedes retirarte. La edad ordinaria es de 67 años, o 65 si acreditas al menos 38 años y 6 meses.
 ## Cómo usar la tabla con tu vida laboral
 El dato de partida no son los años transcurridos desde tu primer empleo, sino el tiempo efectivamente cotizado que habrás acumulado en la fecha de jubilación. Suma lo que ya figura en tu informe de vida laboral y añade los meses que prevés trabajar. Si hoy acreditas 29 años y te quedan 6 en activo, tu referencia es la fila de los 35 años, no la de los 29.
@@ -55,7 +55,7 @@ Si tus demás ingresos no superan el límite legal y resides en España, el comp
 | Sin cónyuge | 14.266,00 € | 1.019,00 € |
 | Cónyuge no a cargo | 13.542,20 € | 967,30 € |
 | Cónyuge a cargo | 20.088,60 € | 1.434,90 € |
-En el ejemplo, una persona sin cónyuge con 10.500 € de pensión y sin otras rentas podría recibir un complemento de 3.766 € al año. El complemento tiene un techo: la cuantía de la pensión no contributiva, 10.045 € en 2027 para un solo titular. Los importes proceden del RDL 46/2026, pendiente de convalidación.
+En el ejemplo, una persona sin cónyuge con 10.500 € de pensión y sin otras rentas podría recibir un complemento de 3.766 € al año. El complemento tiene un techo: la cuantía de la pensión no contributiva, 10.045 € en 2027 para un solo titular. Los importes proceden del RDL 46/2026, convalidado por el Congreso.
 ## Qué pasa si no llegas a 180 meses
 Con 14 años y 11 meses no hay pensión contributiva. Las opciones habituales son:
 1. Seguir trabajando hasta completar el periodo.

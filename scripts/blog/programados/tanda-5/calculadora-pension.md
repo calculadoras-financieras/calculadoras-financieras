@@ -8,7 +8,7 @@ Si te jubilas antes de los 65, la pensión mínima de 2027 es algo más baja que
 | Con cónyuge a cargo | 20.088,60 € | 1.434,90 € | 20.088,60 € |
 | Sin cónyuge | 13.347,60 € | 953,40 € | 14.266,00 € |
 | Con cónyuge no a cargo | 12.615,40 € | 901,10 € | 13.542,20 € |
-Los importes están en el RDL 46/2026, pendiente de convalidación al escribir esta guía.
+Los importes están en el RDL 46/2026, convalidado por el Congreso.
 **Cuánto cambia al cumplir 65.** Para quien no tiene cónyuge, la diferencia es de 918,40 € al año. Con cónyuge no a cargo, 926,80 €. La tabla de mínimos distingue por la edad del titular.
 **Ejemplo de complemento.** Jubilado de 63 años, sin cónyuge, con una pensión reconocida de 11.900 € anuales y sin otras rentas. El mínimo que le corresponde es 13.347,60 €, así que el complemento sería de 1.447,60 € al año, unos 103,40 € por paga.
 ## Condiciones del complemento
@@ -36,7 +36,7 @@ f: rdl46-2026, lgss
 d: Para cobrar el complemento a mínimos en 2027 tus otras rentas no pueden superar 9.773 € sin cónyuge a cargo u 11.399 € con él.
 b: Límite de rentas
 r: complemento-minimos-pension, pension-minima-jubilacion-menor-65-anos, trabajar-por-cuenta-propia-jubilado-limite-smi
-En 2027 puedes recibir complemento a mínimos si tus rentas distintas de la pensión no superan 9.773 € al año sin cónyuge a cargo, u 11.399 € con cónyuge a cargo. Estos límites suben un 3,5 % respecto a 2026 según el RDL 46/2026, pendiente de convalidación.
+En 2027 puedes recibir complemento a mínimos si tus rentas distintas de la pensión no superan 9.773 € al año sin cónyuge a cargo, u 11.399 € con cónyuge a cargo. Estos límites suben un 3,5 % respecto a 2026 según el RDL 46/2026, convalidado por el Congreso.
 ## Qué ingresos cuentan
 - Rendimientos del trabajo.
 - Rendimientos del capital, como intereses o alquileres.
@@ -89,7 +89,7 @@ La ley excluye de estos límites a los pensionistas de gran incapacidad que teng
 2. Réstala del mínimo que te corresponde.
 3. Compara la diferencia con el tope.
 4. El complemento es el menor de ambos importes, siempre que no superes el límite de rentas.
-Los importes de 2027 figuran en el RDL 46/2026, pendiente de convalidación; la no contributiva es la referencia del tope y no una pensión a la que se acumule.
+Los importes de 2027 figuran en el RDL 46/2026, convalidado por el Congreso; la no contributiva es la referencia del tope y no una pensión a la que se acumule.
 ## Por qué existe este techo
 La finalidad del límite es que el complemento no convierta una cotización muy reducida en una prestación muy superior a la de quien no ha cotizado nunca. La referencia es, precisamente, la pensión no contributiva. Así, una persona con una pequeña pensión propia puede cobrar como mucho esa pensión más un complemento equivalente a la no contributiva.
 El caso del cónyuge a cargo sigue la misma lógica: se usa la cuantía que correspondería a dos beneficiarios de no contributiva en el mismo hogar. Ejemplo: pensión reconocida de 2.500 € anuales con cónyuge a cargo. Para llegar a 20.088,60 € faltarían 17.588,60 €, pero el tope es de 17.076,50 €, de modo que el total sería de 19.576,50 €, unos 512 € anuales por debajo del mínimo. Conocerlo evita que una simulación basada solo en las cuantías mínimas sobrestime los ingresos del hogar.
@@ -141,7 +141,7 @@ En 2027 el complemento para la reducción de la brecha de género es de 38,20 �
 | 2 | 76,40 € | 1.069,60 € |
 | 3 | 114,60 € | 1.604,40 € |
 | 4 o más | 152,80 € | 2.139,20 € |
-Cifra del RDL 46/2026, pendiente de convalidación.
+Cifra del RDL 46/2026, convalidado por el Congreso.
 ## Cómo se suma
 - No se tiene en cuenta para el límite máximo de pensiones.
 - No computa como ingreso para decidir el complemento a mínimos.
@@ -216,7 +216,7 @@ Cualquier bien o derecho derivado del trabajo, del capital o de naturaleza prest
 1. Declarar en el primer trimestre los ingresos de la unidad de convivencia del año anterior.
 2. Comunicar cambios de convivencia, estado civil o residencia.
 3. Justificar las rentas con documentos.
-No presentar la declaración puede dar lugar a suspensiones. Las cuantías de 2027 están en el RDL 46/2026, pendiente de convalidación.
+No presentar la declaración puede dar lugar a suspensiones. Las cuantías de 2027 están en el RDL 46/2026, convalidado por el Congreso.
 ## Un año con trabajo temporal
 Supón que consigues un contrato de tres meses con un sueldo total de 4.200 €. Sumados a ningún otro ingreso, superan el umbral compatible en 684,25 €, que sería la reducción anual aproximada de la pensión. Seguirías cobrando 9.360,75 € de pensión más el salario, 13.560,75 € en total, claramente mejor que no trabajar.
 El problema suele ser de tiempos: si cobras la pensión completa durante el año y el ajuste llega después, tendrás que devolver la diferencia. Comunica el empleo cuando empiece y no esperes a la declaración del año siguiente. Calcula también qué ocurre con tu unidad de convivencia, porque un sueldo de cualquier miembro puede hacer superar el límite conjunto. Si la estimación de ingresos es incierta, informa de ella y actualízala cuando cambie; es la mejor forma de evitar reclamaciones con varios meses acumulados.
@@ -249,7 +249,7 @@ Solicitante que vive con dos hermanos cuyos ingresos suman 22.000 €. Tres miem
 1. Que alguien se incorpore o se marche del hogar.
 2. Variaciones de ingresos de cualquier miembro.
 3. Cambio de estado civil.
-Las cifras proceden de la cuantía de 2027 del RDL 46/2026, pendiente de convalidación, aplicada a las reglas de la Ley General de la Seguridad Social.
+Las cifras proceden de la cuantía de 2027 del RDL 46/2026, convalidado por el Congreso, aplicada a las reglas de la Ley General de la Seguridad Social.
 ## Cuando conviven padres e hijos
 El multiplicador de 2,5 protege los hogares en los que la persona solicitante vive con sus hijos o con sus padres. Ejemplo: una persona de 67 años vive con un hijo que gana 30.000 €. Son dos miembros y el límite es de 42.691,25 €. Los ingresos del hijo más la pensión completa suman 40.045 €, por debajo del límite, así que podría cobrar los 10.045 €.
 Si el hijo ganara 36.000 €, la suma sería de 46.045 € y la pensión se reduciría a 6.691,25 €, para no rebasar el tope. Y con ingresos del hijo iguales o superiores a 42.691,25 € no habría derecho por falta de carencia de rentas. Antes de solicitarla conviene reunir las declaraciones de todos los convivientes. La pensión se revisa cada año, de modo que un cambio de empleo de un familiar puede modificar la cuantía o suprimirla.
@@ -311,7 +311,7 @@ El Seguro Obligatorio de Vejez e Invalidez es un régimen extinguido, pero conse
 | Situación | Anual | Por paga (14) |
 | SOVI sin otras pensiones públicas | 9.137,80 € | 652,70 € |
 | SOVI junto a viudedad | 8.870,40 € | 633,60 € |
-Importes del RDL 46/2026, pendiente de convalidación.
+Importes del RDL 46/2026, convalidado por el Congreso.
 ## El límite cuando hay viudedad
 La suma de la viudedad y la SOVI no puede superar el doble de la pensión mínima de viudedad para beneficiarios de 65 años o más. Con el mínimo de 14.266 €, el límite es de 28.532 € anuales. Si se sobrepasa, se reduce la SOVI en lo necesario.
 Ejemplo: viudedad de 21.000 € más SOVI de 8.870,40 € suman 29.870,40 €. El exceso de 1.338,40 € se descuenta de la SOVI, que quedaría en 7.532 €.

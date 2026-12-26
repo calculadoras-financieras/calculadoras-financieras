@@ -84,7 +84,7 @@ La ley prevé un porcentaje adicional cuando, por edad, formación y circunstanc
 | 65 o más | 20.088,60 € | 14.266,00 € | 13.542,20 € |
 | De 60 a 64 | 20.088,60 € | 13.347,60 € | 12.615,40 € |
 | Menor de 60, enfermedad común | 10.518,20 € | 10.518,20 € | 10.428,60 € |
-Importes anuales del RDL 46/2026, pendiente de convalidación.
+Importes anuales del RDL 46/2026, convalidado por el Congreso.
 ## Antes de firmar un nuevo contrato
 1. Compara las tareas con las descritas en tu resolución.
 2. Comunica el nuevo empleo a la Seguridad Social.
@@ -122,7 +122,7 @@ Persona de 48 años con absoluta que acepta un contrato a tiempo parcial de 6 me
 2. Consulta antes si requiere alta.
 3. Ten informes médicos que justifiquen la compatibilidad.
 4. No ignores las citaciones de revisión.
-La pensión mínima de la absoluta en 2027 coincide con la de jubilación a los 65: 14.266 € al año sin cónyuge, 20.088,60 € con cónyuge a cargo, según el RDL 46/2026, pendiente de convalidación.
+La pensión mínima de la absoluta en 2027 coincide con la de jubilación a los 65: 14.266 € al año sin cónyuge, 20.088,60 € con cónyuge a cargo, según el RDL 46/2026, convalidado por el Congreso.
 ## Preguntas que conviene resolver antes de empezar
 Plantea a la Seguridad Social tu actividad por escrito: en qué consiste, cuántas horas, si hay retribución y si exige alta. Una respuesta documentada evita malentendidos. Pregunta también si el inicio puede llevar a una revisión del grado, porque trabajar puede interpretarse como mejoría cuando las tareas contradicen las limitaciones que justificaron la incapacidad.
 Si la actividad es esporádica, como una charla pagada o la venta ocasional de obra artística, la respuesta puede depender de la habitualidad y de las normas específicas del colectivo. No supongas que una cantidad pequeña queda fuera de control, ya que los ingresos figuran en los datos fiscales. Y recuerda el complemento a mínimos: cualquier rendimiento cuenta para el límite de 9.773 € sin cónyuge a cargo, aunque la actividad no suspenda la pensión.
@@ -152,7 +152,7 @@ Supón, como hipótesis, una base mínima de 1.400 € y una última base de 2.2
 ## Otros efectos
 - El complemento no se suspende por un trabajo incompatible con la pensión.
 - Quienes lo tienen reconocido no se ven afectados por el tope de los complementos a mínimos.
-- La pensión mínima de 2027 para este grado es de 21.399 € sin cónyuge y 30.128 € con cónyuge a cargo, según el RDL 46/2026, pendiente de convalidación.
+- La pensión mínima de 2027 para este grado es de 21.399 € sin cónyuge y 30.128 € con cónyuge a cargo, según el RDL 46/2026, convalidado por el Congreso.
 ## Qué documentar
 1. Informes que describan las necesidades de ayuda en actos esenciales.
 2. La base de cotización del mes de referencia.
@@ -328,7 +328,7 @@ La pensión mínima de incapacidad permanente en 2027 depende del grado, de la e
 | Total, 65 o más | 20.088,60 € | 14.266,00 € | 13.542,20 € |
 | Total, 60 a 64 | 20.088,60 € | 13.347,60 € | 12.615,40 € |
 | Total por enfermedad común, menor de 60 | 10.518,20 € | 10.518,20 € | 10.428,60 € |
-Fuente: RDL 46/2026, pendiente de convalidación.
+Fuente: RDL 46/2026, convalidado por el Congreso.
 **Por paga, sin cónyuge:**
 | Grado | Por paga (14) |
 | Gran incapacidad | 1.528,50 € |

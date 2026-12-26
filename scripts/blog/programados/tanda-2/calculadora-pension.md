@@ -45,7 +45,7 @@ Si pierdes el empleo por una causa ajena a tu voluntad puedes adelantar la jubil
 | 1 | 0,63 % | 0,58 % | 0,54 % | 0,50 % |
 **Comparación con la voluntaria.** Con 24 meses de adelanto y menos de 38 años y medio, la voluntaria quita un 21 % y la involuntaria un 15 %. Sobre una pensión de 1.500 € por paga, la diferencia es de 90 €: 1.185 € frente a 1.275 €.
 ## Un tope adicional para pensiones altas
-Tras aplicar los coeficientes, la pensión no puede superar la cuantía máxima reducida en un 0,50 % por cada trimestre o fracción de anticipación. Con el máximo de 2027, 3.481 € según el RDL 46/2026, pendiente de convalidación:
+Tras aplicar los coeficientes, la pensión no puede superar la cuantía máxima reducida en un 0,50 % por cada trimestre o fracción de anticipación. Con el máximo de 2027, 3.481 € según el RDL 46/2026, convalidado por el Congreso:
 | Anticipación | Reducción del tope | Tope resultante |
 | 1 año | 2 % | 3.411,38 € |
 | 2 años | 4 % | 3.341,76 € |
@@ -76,7 +76,7 @@ Cumplir edad y 35 años cotizados no basta. La jubilación anticipada voluntaria
 | Con cónyuge a cargo | 20.088,60 € | 1.434,90 € |
 | Sin cónyuge | 14.266,00 € | 1.019,00 € |
 | Con cónyuge no a cargo | 13.542,20 € | 967,30 € |
-Proceden del RDL 46/2026, pendiente de convalidación parlamentaria al escribir esta guía.
+Proceden del RDL 46/2026, convalidado por el Congreso.
 ## Tres casos
 **Caso 1.** Sin cónyuge, pensión calculada de 1.300 € y 24 meses de adelanto con 36 años cotizados. Con un recorte del 21 %, quedan 1.027 €. Supera los 1.019 €, así que cumple, por muy poco.
 **Caso 2.** La misma persona con pensión calculada de 1.250 €. Tras el recorte quedan 987,50 €. No llega y no puede jubilarse anticipadamente de forma voluntaria.
@@ -100,7 +100,7 @@ f: lgss, rdl46-2026
 d: Qué ocurre con los coeficientes reductores cuando tu pensión supera el máximo: tope reducido y régimen transitorio explicado.
 b: Pensión máxima
 r: pension-maxima-2027, coeficientes-jubilacion-anticipada-voluntaria-tabla, coeficientes-jubilacion-anticipada-involuntaria-tabla
-Si tu pensión teórica supera el máximo, anticipar la jubilación no sale gratis: las reglas evitan que el exceso sobre el tope absorba por completo el recorte. En 2027 la pensión máxima es de 3.481 € por paga, según el RDL 46/2026, pendiente de convalidación.
+Si tu pensión teórica supera el máximo, anticipar la jubilación no sale gratis: las reglas evitan que el exceso sobre el tope absorba por completo el recorte. En 2027 la pensión máxima es de 3.481 € por paga, según el RDL 46/2026, convalidado por el Congreso.
 ## Dónde se aplica el coeficiente
 En la anticipada voluntaria, la ley prevé que si el resultado de la base por el porcentaje es superior al límite máximo, los coeficientes se apliquen sobre ese límite. Este cambio se introduce de forma gradual en un periodo de diez años iniciado en 2024, con tablas transitorias propias. Por eso, el porcentaje exacto de recorte en 2027 puede ser distinto del de la tabla general.
 La norma transitoria añade una garantía: quien tenga una base reguladora superior a la máxima no debe quedar por debajo de lo que le habría correspondido con las reglas vigentes en 2021.

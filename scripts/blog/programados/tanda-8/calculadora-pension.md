@@ -139,7 +139,7 @@ Como regla, las pensiones de un mismo régimen son incompatibles entre sí. Si n
 | Dos pensiones de viudedad | Solo en ciertos casos |
 **Ejemplo de elección.** Incapacidad de 1.200 € por paga y jubilación de 1.350 €. Se paga la de 1.350 €. La diferencia anual es de 2.100 €. Pero si la tributación de una de las dos es más favorable, el neto puede cambiar el orden: compara lo que recibes realmente.
 ## El límite máximo conjunto
-La suma de pensiones concurrentes no puede superar la cuantía máxima vigente cuando se causa la nueva. En 2027, 3.481 € al mes según el RDL 46/2026, pendiente de convalidación. Ejemplo: jubilación de 2.800 € más viudedad de 1.200 € suman 4.000 €; la suma se limita al máximo, 3.481 €.
+La suma de pensiones concurrentes no puede superar la cuantía máxima vigente cuando se causa la nueva. En 2027, 3.481 € al mes según el RDL 46/2026, convalidado por el Congreso. Ejemplo: jubilación de 2.800 € más viudedad de 1.200 € suman 4.000 €; la suma se limita al máximo, 3.481 €.
 Si una se extingue, la otra no puede superar el máximo del año en que se reconoció la última pensión que quede en vigor.
 ## Excepciones que conviene revisar
 La viudedad causada desde situación de no alta solo se suma a otra viudedad si las cotizaciones se superponen al menos quince años. Las orfandades de huérfanos incapacitados tienen normas propias.
@@ -183,7 +183,7 @@ Ejemplo ficticio: seis meses con un 3 % y seis con un 4 % dan una media de 3,5 %
 | 2.200 € | 77,00 € | 2.277,00 € |
 El resultado puede variar por redondeos y por complementos a mínimos, que se recalculan.
 **La pensión máxima inicial.** Las nuevas pensiones que se causan desde 2025 hasta 2050 tienen además un incremento adicional de 0,115 puntos acumulativos anuales en la cuantía máxima. Es un aumento del tope de las nuevas pensiones, no de las que ya se cobran.
-**La tasa actual no predice la próxima.** La subida de 2027 ya está fijada en el RDL 46/2026, pendiente de convalidación. Las siguientes dependerán de la inflación que se registre, así que no conviene proyectar el 3,5 % a toda la jubilación. En tus planes, usa escenarios, por ejemplo del 2 % o del 3 %, como supuestos.
+**La tasa actual no predice la próxima.** La subida de 2027 ya está fijada en el RDL 46/2026, convalidado por el Congreso. Las siguientes dependerán de la inflación que se registre, así que no conviene proyectar el 3,5 % a toda la jubilación. En tus planes, usa escenarios, por ejemplo del 2 % o del 3 %, como supuestos.
 ## Qué pasa con las pensiones ya topadas
 Cuando una pensión inicial quedó limitada por el máximo, al año siguiente se revaloriza sobre esa cuantía limitada, y las subidas posteriores se calculan sobre el importe del año anterior. No se recupera la parte que excedía del tope al jubilarse, salvo lo previsto para el complemento por demora.
 Las pensiones reconocidas por convenios internacionales, de las que España paga solo una proporción, se revalorizan aplicando ese porcentaje al incremento que correspondería a la pensión completa. Así, quien tenga a cargo de España el 60 % de una pensión teórica de 1.000 € recibirá una subida del 60 % de 35 €, es decir, 21 € por paga, con un 3,5 %. Comprueba en la comunicación de enero la cuantía base, los complementos y la retención, porque el neto puede variar en una proporción distinta de la revalorización anunciada.
